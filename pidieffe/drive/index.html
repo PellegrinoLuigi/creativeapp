@@ -22,7 +22,7 @@
   opens this page in a small window. The page asks the extension for its Google token
   (chrome.runtime.sendMessage, allowed only from this address by the extension's
   "externally_connectable"), shows the picker (PDFs only) and sends back the ids of the files
-  picked. The files are then downloaded by the extension itself: nothing passes through here
+  picked (or, with ?mode=folder, the folder where Pidieffe should save). The files are then downloaded by the extension itself: nothing passes through here
   or through any server of ours. Access is the "drive.file" scope: only the files picked.
 -->
 <div class="box">
@@ -41,9 +41,11 @@
   var params = new URLSearchParams(location.search);
   var ext = params.get('ext') || '';
   var lang = (params.get('lang') || 'en').slice(0, 2) === 'it' ? 'it' : 'en';
+  // "folder": choose where Pidieffe saves (one folder); otherwise choose PDFs to open
+  var folderMode = params.get('mode') === 'folder';
   var T = {
-    en: { opening: 'Opening Google Drive…', noExt: 'Open this page from Pidieffe (Home → From Google Drive).', auth: 'Sign in to Google from Pidieffe, then try again.', fail: 'Google Drive could not be opened.', retry: 'Try again', title: 'Choose PDFs' },
-    it: { opening: 'Apertura di Google Drive…', noExt: 'Apri questa pagina da Pidieffe (Home → Da Google Drive).', auth: 'Accedi a Google da Pidieffe, poi riprova.', fail: 'Impossibile aprire Google Drive.', retry: 'Riprova', title: 'Scegli i PDF' },
+    en: { opening: 'Opening Google Drive…', noExt: 'Open this page from Pidieffe (Home → From Google Drive).', auth: 'Sign in to Google from Pidieffe, then try again.', fail: 'Google Drive could not be opened.', retry: 'Try again', title: 'Choose PDFs', folderTitle: 'Choose a folder' },
+    it: { opening: 'Apertura di Google Drive…', noExt: 'Apri questa pagina da Pidieffe (Home → Da Google Drive).', auth: 'Accedi a Google da Pidieffe, poi riprova.', fail: 'Impossibile aprire Google Drive.', retry: 'Riprova', title: 'Scegli i PDF', folderTitle: 'Scegli la cartella' },
   }[lang];
   var msg = document.getElementById('msg');
   var retry = document.getElementById('retry');
@@ -66,15 +68,16 @@
     s.onerror = function () { fail(T.fail); };
     s.onload = function () {
       gapi.load('picker', function () {
-        var view = new google.picker.DocsView(google.picker.ViewId.DOCS).setMimeTypes('application/pdf').setIncludeFolders(true).setSelectFolderEnabled(false);
+        var view = folderMode
+          ? new google.picker.DocsView(google.picker.ViewId.FOLDERS).setMimeTypes('application/vnd.google-apps.folder').setIncludeFolders(true).setSelectFolderEnabled(true)
+          : new google.picker.DocsView(google.picker.ViewId.DOCS).setMimeTypes('application/pdf').setIncludeFolders(true).setSelectFolderEnabled(false);
         var b = new google.picker.PickerBuilder()
           .addView(view)
-          .enableFeature(google.picker.Feature.MULTISELECT_ENABLED)
           .enableFeature(google.picker.Feature.SUPPORT_DRIVES)
           .setOAuthToken(r.token)
           .setAppId(APP_ID)
           .setLocale(lang)
-          .setTitle(T.title)
+          .setTitle(folderMode ? T.folderTitle : T.title)
           .setCallback(function (data) {
             var action = data[google.picker.Response.ACTION];
             if (action === google.picker.Action.PICKED) {
@@ -86,6 +89,7 @@
               send({ type: 'pidieffe.drive.cancel' });
             }
           });
+        if (!folderMode) b.enableFeature(google.picker.Feature.MULTISELECT_ENABLED);
         if (API_KEY) b.setDeveloperKey(API_KEY);
         b.build().setVisible(true);
       });
