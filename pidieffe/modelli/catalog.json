@@ -1,0 +1,2882 @@
+{
+ "schemaVersion": 1,
+ "name": "Pidieffe templates",
+ "updatedAt": "2026-12-03",
+ "homepage": "https://pellegrinoluigi.github.io/creativeapp/pidieffe/modelli/",
+ "disclaimer": {
+  "it": "Modelli di uso comune, da verificare con l’ente o la persona a cui sono destinati: non sono consulenza legale.",
+  "en": "Common templates, to check with the office or person they are for: they are not legal advice."
+ },
+ "categories": [
+  {
+   "id": "autocertificazioni",
+   "label": {
+    "it": "Autocertificazioni e dichiarazioni",
+    "en": "Self-declarations"
+   },
+   "icon": "🧑‍⚖️"
+  },
+  {
+   "id": "deleghe",
+   "label": {
+    "it": "Deleghe",
+    "en": "Proxies"
+   },
+   "icon": "✍️"
+  },
+  {
+   "id": "pa",
+   "label": {
+    "it": "Pubblica amministrazione",
+    "en": "Public offices"
+   },
+   "icon": "🏛️"
+  },
+  {
+   "id": "lettere",
+   "label": {
+    "it": "Lettere e contratti",
+    "en": "Letters and contracts"
+   },
+   "icon": "✉️"
+  },
+  {
+   "id": "pagamenti",
+   "label": {
+    "it": "Pagamenti",
+    "en": "Payments"
+   },
+   "icon": "💶"
+  },
+  {
+   "id": "casa",
+   "label": {
+    "it": "Casa e affitti",
+    "en": "Home and rent"
+   },
+   "icon": "🏠"
+  }
+ ],
+ "templates": [
+  {
+   "id": "autocertificazione-generica",
+   "version": "1.0.0",
+   "name": {
+    "it": "Autocertificazione generica",
+    "en": "Self-certification (general)"
+   },
+   "description": {
+    "it": "Dichiarazione sostitutiva di certificazione (art. 46 DPR 445/2000) con spazio libero per qualsiasi stato, qualità personale o fatto.",
+    "en": "Italian self-certification (art. 46 DPR 445/2000) with free space for any status or fact."
+   },
+   "icon": "📄",
+   "categories": [
+    "autocertificazioni",
+    "pa"
+   ],
+   "universal": true,
+   "tags": [
+    "dichiarazione sostitutiva di certificazione",
+    "art. 46",
+    "dpr 445"
+   ],
+   "lang": "it",
+   "file": "pdf/autocertificazione-generica.pdf",
+   "pages": 1,
+   "size": 4241,
+   "sha256": "27efa3bb1a45267f672e33827930efe78d3c4ab973d43db924c3b706320a40f3",
+   "fields": [
+    {
+     "name": "Nome e cognome",
+     "type": "text",
+     "page": 0,
+     "x": 157.5,
+     "y": 726.0,
+     "w": 205,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Luogo di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 404.4,
+     "y": 726.0,
+     "w": 120.9,
+     "h": 15,
+     "preset": "birthPlace"
+    },
+    {
+     "name": "Provincia di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 76.7,
+     "y": 703.0,
+     "w": 32,
+     "h": 15
+    },
+    {
+     "name": "Data di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 127.6,
+     "y": 703.0,
+     "w": 80,
+     "h": 15,
+     "preset": "birthDate"
+    },
+    {
+     "name": "Città",
+     "type": "text",
+     "page": 0,
+     "x": 268.5,
+     "y": 703.0,
+     "w": 130,
+     "h": 15,
+     "preset": "city"
+    },
+    {
+     "name": "Provincia",
+     "type": "text",
+     "page": 0,
+     "x": 408.1,
+     "y": 703.0,
+     "w": 32,
+     "h": 15,
+     "preset": "province"
+    },
+    {
+     "name": "Via",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 680.0,
+     "w": 180,
+     "h": 15,
+     "preset": "street"
+    },
+    {
+     "name": "Numero civico",
+     "type": "text",
+     "page": 0,
+     "x": 264.4,
+     "y": 680.0,
+     "w": 36,
+     "h": 15,
+     "preset": "streetNo"
+    },
+    {
+     "name": "Codice fiscale",
+     "type": "text",
+     "page": 0,
+     "x": 374.8,
+     "y": 680.0,
+     "w": 150,
+     "h": 15,
+     "preset": "taxCode"
+    },
+    {
+     "name": "Dichiarazione",
+     "type": "multiline",
+     "page": 0,
+     "x": 70,
+     "y": 555.5,
+     "w": 455.3,
+     "h": 182
+    },
+    {
+     "name": "Luogo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 347.0,
+     "w": 110,
+     "h": 15,
+     "preset": "place"
+    },
+    {
+     "name": "Data",
+     "type": "text",
+     "page": 0,
+     "x": 188.6,
+     "y": 347.0,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Firma Il/La dichiarante",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 331.5,
+     "w": 204.9,
+     "h": 36,
+     "preset": "signature"
+    }
+   ]
+  },
+  {
+   "id": "atto-notorieta",
+   "version": "1.0.0",
+   "name": {
+    "it": "Dichiarazione sostitutiva dell’atto di notorietà",
+    "en": "Affidavit (atto di notorietà)"
+   },
+   "description": {
+    "it": "Per dichiarare fatti, stati e qualità che non rientrano nelle autocertificazioni (art. 47 DPR 445/2000).",
+    "en": "To declare facts and circumstances not covered by self-certification (art. 47 DPR 445/2000)."
+   },
+   "icon": "📜",
+   "categories": [
+    "autocertificazioni",
+    "pa"
+   ],
+   "universal": true,
+   "tags": [
+    "dichiarazione sostitutiva",
+    "art. 47",
+    "notorietà"
+   ],
+   "lang": "it",
+   "file": "pdf/atto-notorieta.pdf",
+   "pages": 1,
+   "size": 4258,
+   "sha256": "3e5488fc49a85edea5ede41cf72c1391d223710b74c7a6209629d896ee8366ae",
+   "fields": [
+    {
+     "name": "Nome e cognome",
+     "type": "text",
+     "page": 0,
+     "x": 157.5,
+     "y": 726.0,
+     "w": 205,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Luogo di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 404.4,
+     "y": 726.0,
+     "w": 120.9,
+     "h": 15,
+     "preset": "birthPlace"
+    },
+    {
+     "name": "Provincia di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 76.7,
+     "y": 703.0,
+     "w": 32,
+     "h": 15
+    },
+    {
+     "name": "Data di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 127.6,
+     "y": 703.0,
+     "w": 80,
+     "h": 15,
+     "preset": "birthDate"
+    },
+    {
+     "name": "Città",
+     "type": "text",
+     "page": 0,
+     "x": 268.5,
+     "y": 703.0,
+     "w": 130,
+     "h": 15,
+     "preset": "city"
+    },
+    {
+     "name": "Provincia",
+     "type": "text",
+     "page": 0,
+     "x": 408.1,
+     "y": 703.0,
+     "w": 32,
+     "h": 15,
+     "preset": "province"
+    },
+    {
+     "name": "Via",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 680.0,
+     "w": 180,
+     "h": 15,
+     "preset": "street"
+    },
+    {
+     "name": "Numero civico",
+     "type": "text",
+     "page": 0,
+     "x": 264.4,
+     "y": 680.0,
+     "w": 36,
+     "h": 15,
+     "preset": "streetNo"
+    },
+    {
+     "name": "Codice fiscale",
+     "type": "text",
+     "page": 0,
+     "x": 374.8,
+     "y": 680.0,
+     "w": 150,
+     "h": 15,
+     "preset": "taxCode"
+    },
+    {
+     "name": "Dichiarazione",
+     "type": "multiline",
+     "page": 0,
+     "x": 70,
+     "y": 555.5,
+     "w": 455.3,
+     "h": 205
+    },
+    {
+     "name": "Luogo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 324.0,
+     "w": 110,
+     "h": 15,
+     "preset": "place"
+    },
+    {
+     "name": "Data",
+     "type": "text",
+     "page": 0,
+     "x": 188.6,
+     "y": 324.0,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Firma Il/La dichiarante",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 308.5,
+     "w": 204.9,
+     "h": 36,
+     "preset": "signature"
+    }
+   ]
+  },
+  {
+   "id": "autocertificazione-residenza",
+   "version": "1.0.0",
+   "name": {
+    "it": "Autocertificazione di residenza",
+    "en": "Self-certification of residence"
+   },
+   "description": {
+    "it": "Dichiara il Comune e l’indirizzo di residenza (art. 46, lett. b).",
+    "en": "States the town and address of residence."
+   },
+   "icon": "🏠",
+   "categories": [
+    "autocertificazioni",
+    "casa"
+   ],
+   "universal": false,
+   "tags": [
+    "residenza",
+    "indirizzo"
+   ],
+   "lang": "it",
+   "file": "pdf/autocertificazione-residenza.pdf",
+   "pages": 1,
+   "size": 4264,
+   "sha256": "1927fe35899a6fb7b38e8b7940d48c5961a387555ce12a59a541bfb0b13a64d7",
+   "fields": [
+    {
+     "name": "Nome e cognome",
+     "type": "text",
+     "page": 0,
+     "x": 157.5,
+     "y": 726.0,
+     "w": 205,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Luogo di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 404.4,
+     "y": 726.0,
+     "w": 120.9,
+     "h": 15,
+     "preset": "birthPlace"
+    },
+    {
+     "name": "Provincia di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 76.7,
+     "y": 703.0,
+     "w": 32,
+     "h": 15
+    },
+    {
+     "name": "Data di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 127.6,
+     "y": 703.0,
+     "w": 80,
+     "h": 15,
+     "preset": "birthDate"
+    },
+    {
+     "name": "Codice fiscale",
+     "type": "text",
+     "page": 0,
+     "x": 282.0,
+     "y": 703.0,
+     "w": 150,
+     "h": 15,
+     "preset": "taxCode"
+    },
+    {
+     "name": "Città",
+     "type": "text",
+     "page": 0,
+     "x": 227.8,
+     "y": 576.0,
+     "w": 130,
+     "h": 15,
+     "preset": "city"
+    },
+    {
+     "name": "Provincia",
+     "type": "text",
+     "page": 0,
+     "x": 367.4,
+     "y": 576.0,
+     "w": 32,
+     "h": 15,
+     "preset": "province"
+    },
+    {
+     "name": "Via",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 553.0,
+     "w": 180,
+     "h": 15,
+     "preset": "street"
+    },
+    {
+     "name": "Numero civico",
+     "type": "text",
+     "page": 0,
+     "x": 264.4,
+     "y": 553.0,
+     "w": 36,
+     "h": 15,
+     "preset": "streetNo"
+    },
+    {
+     "name": "CAP",
+     "type": "text",
+     "page": 0,
+     "x": 334.2,
+     "y": 553.0,
+     "w": 50,
+     "h": 15,
+     "preset": "zip"
+    },
+    {
+     "name": "Note",
+     "type": "text",
+     "page": 0,
+     "x": 142.8,
+     "y": 524.0,
+     "w": 382.4,
+     "h": 15
+    },
+    {
+     "name": "Luogo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 481.0,
+     "w": 110,
+     "h": 15,
+     "preset": "place"
+    },
+    {
+     "name": "Data",
+     "type": "text",
+     "page": 0,
+     "x": 188.6,
+     "y": 481.0,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Firma Il/La dichiarante",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 465.5,
+     "w": 204.9,
+     "h": 36,
+     "preset": "signature"
+    }
+   ]
+  },
+  {
+   "id": "autocertificazione-stato-famiglia",
+   "version": "1.0.0",
+   "name": {
+    "it": "Autocertificazione di stato di famiglia",
+    "en": "Self-certification of household"
+   },
+   "description": {
+    "it": "La composizione della famiglia anagrafica, con tabella dei componenti (art. 46, lett. f).",
+    "en": "The members of the household, in a table."
+   },
+   "icon": "👨‍👩‍👧",
+   "categories": [
+    "autocertificazioni"
+   ],
+   "universal": false,
+   "tags": [
+    "famiglia",
+    "stato di famiglia",
+    "componenti"
+   ],
+   "lang": "it",
+   "file": "pdf/autocertificazione-stato-famiglia.pdf",
+   "pages": 1,
+   "size": 4578,
+   "sha256": "aba99afe0f87512c90b034c13d01f1182574474dfb6791d0a36770da02e36980",
+   "fields": [
+    {
+     "name": "Nome e cognome",
+     "type": "text",
+     "page": 0,
+     "x": 157.5,
+     "y": 726.0,
+     "w": 205,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Luogo di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 404.4,
+     "y": 726.0,
+     "w": 120.9,
+     "h": 15,
+     "preset": "birthPlace"
+    },
+    {
+     "name": "Provincia di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 76.7,
+     "y": 703.0,
+     "w": 32,
+     "h": 15
+    },
+    {
+     "name": "Data di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 127.6,
+     "y": 703.0,
+     "w": 80,
+     "h": 15,
+     "preset": "birthDate"
+    },
+    {
+     "name": "Codice fiscale",
+     "type": "text",
+     "page": 0,
+     "x": 282.0,
+     "y": 703.0,
+     "w": 150,
+     "h": 15,
+     "preset": "taxCode"
+    },
+    {
+     "name": "Città",
+     "type": "text",
+     "page": 0,
+     "x": 345.9,
+     "y": 576.0,
+     "w": 130,
+     "h": 15,
+     "preset": "city"
+    },
+    {
+     "name": "Provincia",
+     "type": "text",
+     "page": 0,
+     "x": 485.5,
+     "y": 576.0,
+     "w": 32,
+     "h": 15,
+     "preset": "province"
+    },
+    {
+     "name": "Via",
+     "type": "text",
+     "page": 0,
+     "x": 98.8,
+     "y": 553.0,
+     "w": 180,
+     "h": 15,
+     "preset": "street"
+    },
+    {
+     "name": "Numero civico",
+     "type": "text",
+     "page": 0,
+     "x": 293.1,
+     "y": 553.0,
+     "w": 36,
+     "h": 15,
+     "preset": "streetNo"
+    },
+    {
+     "name": "Componente 1",
+     "type": "text",
+     "page": 0,
+     "x": 72,
+     "y": 508.5,
+     "w": 150.8,
+     "h": 18,
+     "preset": "fullName"
+    },
+    {
+     "name": "Luogo di nascita componente 1",
+     "type": "text",
+     "page": 0,
+     "x": 226.8,
+     "y": 508.5,
+     "w": 109.8,
+     "h": 18,
+     "preset": "birthPlace"
+    },
+    {
+     "name": "Data di nascita componente 1",
+     "type": "text",
+     "page": 0,
+     "x": 340.6,
+     "y": 508.5,
+     "w": 68.8,
+     "h": 18,
+     "preset": "birthDate"
+    },
+    {
+     "name": "Parentela 1",
+     "type": "text",
+     "page": 0,
+     "x": 413.5,
+     "y": 508.5,
+     "w": 109.8,
+     "h": 18,
+     "value": "Dichiarante"
+    },
+    {
+     "name": "Componente 2",
+     "type": "text",
+     "page": 0,
+     "x": 72,
+     "y": 486.5,
+     "w": 150.8,
+     "h": 18
+    },
+    {
+     "name": "Luogo di nascita componente 2",
+     "type": "text",
+     "page": 0,
+     "x": 226.8,
+     "y": 486.5,
+     "w": 109.8,
+     "h": 18
+    },
+    {
+     "name": "Data di nascita componente 2",
+     "type": "text",
+     "page": 0,
+     "x": 340.6,
+     "y": 486.5,
+     "w": 68.8,
+     "h": 18
+    },
+    {
+     "name": "Parentela 2",
+     "type": "text",
+     "page": 0,
+     "x": 413.5,
+     "y": 486.5,
+     "w": 109.8,
+     "h": 18
+    },
+    {
+     "name": "Componente 3",
+     "type": "text",
+     "page": 0,
+     "x": 72,
+     "y": 464.5,
+     "w": 150.8,
+     "h": 18
+    },
+    {
+     "name": "Luogo di nascita componente 3",
+     "type": "text",
+     "page": 0,
+     "x": 226.8,
+     "y": 464.5,
+     "w": 109.8,
+     "h": 18
+    },
+    {
+     "name": "Data di nascita componente 3",
+     "type": "text",
+     "page": 0,
+     "x": 340.6,
+     "y": 464.5,
+     "w": 68.8,
+     "h": 18
+    },
+    {
+     "name": "Parentela 3",
+     "type": "text",
+     "page": 0,
+     "x": 413.5,
+     "y": 464.5,
+     "w": 109.8,
+     "h": 18
+    },
+    {
+     "name": "Componente 4",
+     "type": "text",
+     "page": 0,
+     "x": 72,
+     "y": 442.5,
+     "w": 150.8,
+     "h": 18
+    },
+    {
+     "name": "Luogo di nascita componente 4",
+     "type": "text",
+     "page": 0,
+     "x": 226.8,
+     "y": 442.5,
+     "w": 109.8,
+     "h": 18
+    },
+    {
+     "name": "Data di nascita componente 4",
+     "type": "text",
+     "page": 0,
+     "x": 340.6,
+     "y": 442.5,
+     "w": 68.8,
+     "h": 18
+    },
+    {
+     "name": "Parentela 4",
+     "type": "text",
+     "page": 0,
+     "x": 413.5,
+     "y": 442.5,
+     "w": 109.8,
+     "h": 18
+    },
+    {
+     "name": "Componente 5",
+     "type": "text",
+     "page": 0,
+     "x": 72,
+     "y": 420.5,
+     "w": 150.8,
+     "h": 18
+    },
+    {
+     "name": "Luogo di nascita componente 5",
+     "type": "text",
+     "page": 0,
+     "x": 226.8,
+     "y": 420.5,
+     "w": 109.8,
+     "h": 18
+    },
+    {
+     "name": "Data di nascita componente 5",
+     "type": "text",
+     "page": 0,
+     "x": 340.6,
+     "y": 420.5,
+     "w": 68.8,
+     "h": 18
+    },
+    {
+     "name": "Parentela 5",
+     "type": "text",
+     "page": 0,
+     "x": 413.5,
+     "y": 420.5,
+     "w": 109.8,
+     "h": 18
+    },
+    {
+     "name": "Componente 6",
+     "type": "text",
+     "page": 0,
+     "x": 72,
+     "y": 398.5,
+     "w": 150.8,
+     "h": 18
+    },
+    {
+     "name": "Luogo di nascita componente 6",
+     "type": "text",
+     "page": 0,
+     "x": 226.8,
+     "y": 398.5,
+     "w": 109.8,
+     "h": 18
+    },
+    {
+     "name": "Data di nascita componente 6",
+     "type": "text",
+     "page": 0,
+     "x": 340.6,
+     "y": 398.5,
+     "w": 68.8,
+     "h": 18
+    },
+    {
+     "name": "Parentela 6",
+     "type": "text",
+     "page": 0,
+     "x": 413.5,
+     "y": 398.5,
+     "w": 109.8,
+     "h": 18
+    },
+    {
+     "name": "Componente 7",
+     "type": "text",
+     "page": 0,
+     "x": 72,
+     "y": 376.5,
+     "w": 150.8,
+     "h": 18
+    },
+    {
+     "name": "Luogo di nascita componente 7",
+     "type": "text",
+     "page": 0,
+     "x": 226.8,
+     "y": 376.5,
+     "w": 109.8,
+     "h": 18
+    },
+    {
+     "name": "Data di nascita componente 7",
+     "type": "text",
+     "page": 0,
+     "x": 340.6,
+     "y": 376.5,
+     "w": 68.8,
+     "h": 18
+    },
+    {
+     "name": "Parentela 7",
+     "type": "text",
+     "page": 0,
+     "x": 413.5,
+     "y": 376.5,
+     "w": 109.8,
+     "h": 18
+    },
+    {
+     "name": "Luogo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 326.0,
+     "w": 110,
+     "h": 15,
+     "preset": "place"
+    },
+    {
+     "name": "Data",
+     "type": "text",
+     "page": 0,
+     "x": 188.6,
+     "y": 326.0,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Firma Il/La dichiarante",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 310.5,
+     "w": 204.9,
+     "h": 36,
+     "preset": "signature"
+    }
+   ]
+  },
+  {
+   "id": "autocertificazione-nascita",
+   "version": "1.0.0",
+   "name": {
+    "it": "Autocertificazione di nascita",
+    "en": "Self-certification of birth"
+   },
+   "description": {
+    "it": "Luogo e data di nascita (art. 46, lett. a).",
+    "en": "Place and date of birth."
+   },
+   "icon": "👶",
+   "categories": [
+    "autocertificazioni"
+   ],
+   "universal": false,
+   "tags": [
+    "nascita",
+    "data di nascita"
+   ],
+   "lang": "it",
+   "file": "pdf/autocertificazione-nascita.pdf",
+   "pages": 1,
+   "size": 4207,
+   "sha256": "d55f96116d645fe5d32a6aa335d91fca7bea475e22e2543cb63d2b85f44e21de",
+   "fields": [
+    {
+     "name": "Nome e cognome",
+     "type": "text",
+     "page": 0,
+     "x": 157.5,
+     "y": 726.0,
+     "w": 205,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Città",
+     "type": "text",
+     "page": 0,
+     "x": 417.8,
+     "y": 726.0,
+     "w": 107.5,
+     "h": 15,
+     "preset": "city"
+    },
+    {
+     "name": "Provincia",
+     "type": "text",
+     "page": 0,
+     "x": 76.7,
+     "y": 703.0,
+     "w": 32,
+     "h": 15,
+     "preset": "province"
+    },
+    {
+     "name": "Via",
+     "type": "text",
+     "page": 0,
+     "x": 147.0,
+     "y": 703.0,
+     "w": 180,
+     "h": 15,
+     "preset": "street"
+    },
+    {
+     "name": "Numero civico",
+     "type": "text",
+     "page": 0,
+     "x": 341.4,
+     "y": 703.0,
+     "w": 36,
+     "h": 15,
+     "preset": "streetNo"
+    },
+    {
+     "name": "Codice fiscale",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 680.0,
+     "w": 150,
+     "h": 15,
+     "preset": "taxCode"
+    },
+    {
+     "name": "Luogo di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 151.8,
+     "y": 553.0,
+     "w": 140,
+     "h": 15,
+     "preset": "birthPlace"
+    },
+    {
+     "name": "Provincia di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 301.3,
+     "y": 553.0,
+     "w": 32,
+     "h": 15
+    },
+    {
+     "name": "Stato di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 372.3,
+     "y": 553.0,
+     "w": 120.0,
+     "h": 15
+    },
+    {
+     "name": "Data di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 530.0,
+     "w": 80,
+     "h": 15,
+     "preset": "birthDate"
+    },
+    {
+     "name": "Note",
+     "type": "text",
+     "page": 0,
+     "x": 142.8,
+     "y": 501.0,
+     "w": 382.4,
+     "h": 15
+    },
+    {
+     "name": "Luogo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 458.0,
+     "w": 110,
+     "h": 15,
+     "preset": "place"
+    },
+    {
+     "name": "Data",
+     "type": "text",
+     "page": 0,
+     "x": 188.6,
+     "y": 458.0,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Firma Il/La dichiarante",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 442.5,
+     "w": 204.9,
+     "h": 36,
+     "preset": "signature"
+    }
+   ]
+  },
+  {
+   "id": "conformita-originale",
+   "version": "1.0.0",
+   "name": {
+    "it": "Dichiarazione di conformità all’originale",
+    "en": "Declaration of true copy"
+   },
+   "description": {
+    "it": "Dichiara che le copie allegate sono conformi agli originali (artt. 19 e 47 DPR 445/2000).",
+    "en": "States that the attached copies match the originals."
+   },
+   "icon": "📑",
+   "categories": [
+    "autocertificazioni",
+    "pa"
+   ],
+   "universal": false,
+   "tags": [
+    "copia conforme",
+    "conformità",
+    "allegati"
+   ],
+   "lang": "it",
+   "file": "pdf/conformita-originale.pdf",
+   "pages": 1,
+   "size": 4651,
+   "sha256": "ab6e51336213e60e327b8b660aa375b0ac0f933838fbfe679055f35cf3111f90",
+   "fields": [
+    {
+     "name": "Nome e cognome",
+     "type": "text",
+     "page": 0,
+     "x": 157.5,
+     "y": 726.0,
+     "w": 205,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Luogo di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 404.4,
+     "y": 726.0,
+     "w": 120.9,
+     "h": 15,
+     "preset": "birthPlace"
+    },
+    {
+     "name": "Provincia di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 76.7,
+     "y": 703.0,
+     "w": 32,
+     "h": 15
+    },
+    {
+     "name": "Data di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 127.6,
+     "y": 703.0,
+     "w": 80,
+     "h": 15,
+     "preset": "birthDate"
+    },
+    {
+     "name": "Città",
+     "type": "text",
+     "page": 0,
+     "x": 268.5,
+     "y": 703.0,
+     "w": 130,
+     "h": 15,
+     "preset": "city"
+    },
+    {
+     "name": "Provincia",
+     "type": "text",
+     "page": 0,
+     "x": 408.1,
+     "y": 703.0,
+     "w": 32,
+     "h": 15,
+     "preset": "province"
+    },
+    {
+     "name": "Via",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 680.0,
+     "w": 180,
+     "h": 15,
+     "preset": "street"
+    },
+    {
+     "name": "Numero civico",
+     "type": "text",
+     "page": 0,
+     "x": 264.4,
+     "y": 680.0,
+     "w": 36,
+     "h": 15,
+     "preset": "streetNo"
+    },
+    {
+     "name": "Codice fiscale",
+     "type": "text",
+     "page": 0,
+     "x": 374.8,
+     "y": 680.0,
+     "w": 150,
+     "h": 15,
+     "preset": "taxCode"
+    },
+    {
+     "name": "Ente o ufficio",
+     "type": "text",
+     "page": 0,
+     "x": 294.5,
+     "y": 530.0,
+     "w": 230.7,
+     "h": 15
+    },
+    {
+     "name": "Documento 1",
+     "type": "text",
+     "page": 0,
+     "x": 81.5,
+     "y": 501.0,
+     "w": 443.8,
+     "h": 15
+    },
+    {
+     "name": "Documento 2",
+     "type": "text",
+     "page": 0,
+     "x": 81.5,
+     "y": 478.0,
+     "w": 443.8,
+     "h": 15
+    },
+    {
+     "name": "Documento 3",
+     "type": "text",
+     "page": 0,
+     "x": 81.5,
+     "y": 455.0,
+     "w": 443.8,
+     "h": 15
+    },
+    {
+     "name": "Documento 4",
+     "type": "text",
+     "page": 0,
+     "x": 81.5,
+     "y": 432.0,
+     "w": 443.8,
+     "h": 15
+    },
+    {
+     "name": "Documento 5",
+     "type": "text",
+     "page": 0,
+     "x": 81.5,
+     "y": 409.0,
+     "w": 443.8,
+     "h": 15
+    },
+    {
+     "name": "Documento 6",
+     "type": "text",
+     "page": 0,
+     "x": 81.5,
+     "y": 386.0,
+     "w": 443.8,
+     "h": 15
+    },
+    {
+     "name": "Pagine allegate",
+     "type": "text",
+     "page": 0,
+     "x": 258.1,
+     "y": 357.0,
+     "w": 50.0,
+     "h": 15
+    },
+    {
+     "name": "Luogo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 314.0,
+     "w": 110,
+     "h": 15,
+     "preset": "place"
+    },
+    {
+     "name": "Data",
+     "type": "text",
+     "page": 0,
+     "x": 188.6,
+     "y": 314.0,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Firma Il/La dichiarante",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 298.5,
+     "w": 204.9,
+     "h": 36,
+     "preset": "signature"
+    }
+   ]
+  },
+  {
+   "id": "delega-generica",
+   "version": "1.0.0",
+   "name": {
+    "it": "Delega generica",
+    "en": "General proxy"
+   },
+   "description": {
+    "it": "Delega una persona a compiere operazioni per tuo conto presso un ente o un ufficio.",
+    "en": "Authorises someone to act for you at an office."
+   },
+   "icon": "🤝",
+   "categories": [
+    "deleghe",
+    "pa"
+   ],
+   "universal": true,
+   "tags": [
+    "delega",
+    "delegato",
+    "delegante"
+   ],
+   "lang": "it",
+   "file": "pdf/delega-generica.pdf",
+   "pages": 1,
+   "size": 3165,
+   "sha256": "c78dfff46a57c6a14e6bf0b56414816593db03a628abf66f318d82b7410f5681",
+   "fields": [
+    {
+     "name": "Nome e cognome",
+     "type": "text",
+     "page": 0,
+     "x": 212.1,
+     "y": 738.5,
+     "w": 205,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Luogo di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 715.5,
+     "w": 140,
+     "h": 15,
+     "preset": "birthPlace"
+    },
+    {
+     "name": "Provincia di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 219.6,
+     "y": 715.5,
+     "w": 32,
+     "h": 15
+    },
+    {
+     "name": "Data di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 270.4,
+     "y": 715.5,
+     "w": 80,
+     "h": 15,
+     "preset": "birthDate"
+    },
+    {
+     "name": "Città",
+     "type": "text",
+     "page": 0,
+     "x": 411.4,
+     "y": 715.5,
+     "w": 113.9,
+     "h": 15,
+     "preset": "city"
+    },
+    {
+     "name": "Provincia",
+     "type": "text",
+     "page": 0,
+     "x": 76.7,
+     "y": 692.5,
+     "w": 32,
+     "h": 15,
+     "preset": "province"
+    },
+    {
+     "name": "Via",
+     "type": "text",
+     "page": 0,
+     "x": 147.0,
+     "y": 692.5,
+     "w": 180,
+     "h": 15,
+     "preset": "street"
+    },
+    {
+     "name": "Numero civico",
+     "type": "text",
+     "page": 0,
+     "x": 341.4,
+     "y": 692.5,
+     "w": 36,
+     "h": 15,
+     "preset": "streetNo"
+    },
+    {
+     "name": "Codice fiscale",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 669.5,
+     "w": 150,
+     "h": 15,
+     "preset": "taxCode"
+    },
+    {
+     "name": "Documento delegante",
+     "type": "text",
+     "page": 0,
+     "x": 173.2,
+     "y": 640.5,
+     "w": 110.0,
+     "h": 15
+    },
+    {
+     "name": "Numero documento delegante",
+     "type": "text",
+     "page": 0,
+     "x": 297.6,
+     "y": 640.5,
+     "w": 100.0,
+     "h": 15
+    },
+    {
+     "name": "Nome e cognome delegato",
+     "type": "text",
+     "page": 0,
+     "x": 138.4,
+     "y": 588.5,
+     "w": 205.0,
+     "h": 15
+    },
+    {
+     "name": "Luogo di nascita delegato",
+     "type": "text",
+     "page": 0,
+     "x": 385.2,
+     "y": 588.5,
+     "w": 130.0,
+     "h": 15
+    },
+    {
+     "name": "Data di nascita delegato",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 565.5,
+     "w": 80.0,
+     "h": 15
+    },
+    {
+     "name": "Città delegato",
+     "type": "text",
+     "page": 0,
+     "x": 211.0,
+     "y": 565.5,
+     "w": 130.0,
+     "h": 15
+    },
+    {
+     "name": "Via delegato",
+     "type": "text",
+     "page": 0,
+     "x": 372.6,
+     "y": 565.5,
+     "w": 152.7,
+     "h": 15
+    },
+    {
+     "name": "Documento delegato",
+     "type": "text",
+     "page": 0,
+     "x": 173.2,
+     "y": 542.5,
+     "w": 110.0,
+     "h": 15
+    },
+    {
+     "name": "Numero documento delegato",
+     "type": "text",
+     "page": 0,
+     "x": 297.6,
+     "y": 542.5,
+     "w": 100.0,
+     "h": 15
+    },
+    {
+     "name": "Ente o ufficio",
+     "type": "text",
+     "page": 0,
+     "x": 238.6,
+     "y": 513.5,
+     "w": 286.7,
+     "h": 15
+    },
+    {
+     "name": "Operazioni delegate",
+     "type": "multiline",
+     "page": 0,
+     "x": 70,
+     "y": 464.0,
+     "w": 455.3,
+     "h": 90
+    },
+    {
+     "name": "Luogo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 295.5,
+     "w": 110,
+     "h": 15,
+     "preset": "place"
+    },
+    {
+     "name": "Data",
+     "type": "text",
+     "page": 0,
+     "x": 188.6,
+     "y": 295.5,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Firma Il/La delegante",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 280.0,
+     "w": 204.9,
+     "h": 36,
+     "preset": "signature"
+    },
+    {
+     "name": "Firma Il/La delegato/a (per accettazione)",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 204.0,
+     "w": 204.9,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "id": "delega-ritiro-documenti",
+   "version": "1.0.0",
+   "name": {
+    "it": "Delega per ritiro documenti",
+    "en": "Proxy to collect documents"
+   },
+   "description": {
+    "it": "Delega una persona a ritirare documenti, referti o certificati al posto tuo.",
+    "en": "Authorises someone to collect documents for you."
+   },
+   "icon": "📬",
+   "categories": [
+    "deleghe"
+   ],
+   "universal": false,
+   "tags": [
+    "delega",
+    "ritiro",
+    "referti",
+    "certificati"
+   ],
+   "lang": "it",
+   "file": "pdf/delega-ritiro-documenti.pdf",
+   "pages": 1,
+   "size": 3168,
+   "sha256": "df33c4188e1659137fac07a76ec94ebf1f5ed331ff8f6f67440eecb6f33e005d",
+   "fields": [
+    {
+     "name": "Nome e cognome",
+     "type": "text",
+     "page": 0,
+     "x": 212.1,
+     "y": 738.5,
+     "w": 205,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Luogo di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 715.5,
+     "w": 140,
+     "h": 15,
+     "preset": "birthPlace"
+    },
+    {
+     "name": "Provincia di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 219.6,
+     "y": 715.5,
+     "w": 32,
+     "h": 15
+    },
+    {
+     "name": "Data di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 270.4,
+     "y": 715.5,
+     "w": 80,
+     "h": 15,
+     "preset": "birthDate"
+    },
+    {
+     "name": "Città",
+     "type": "text",
+     "page": 0,
+     "x": 411.4,
+     "y": 715.5,
+     "w": 113.9,
+     "h": 15,
+     "preset": "city"
+    },
+    {
+     "name": "Provincia",
+     "type": "text",
+     "page": 0,
+     "x": 76.7,
+     "y": 692.5,
+     "w": 32,
+     "h": 15,
+     "preset": "province"
+    },
+    {
+     "name": "Via",
+     "type": "text",
+     "page": 0,
+     "x": 147.0,
+     "y": 692.5,
+     "w": 180,
+     "h": 15,
+     "preset": "street"
+    },
+    {
+     "name": "Numero civico",
+     "type": "text",
+     "page": 0,
+     "x": 341.4,
+     "y": 692.5,
+     "w": 36,
+     "h": 15,
+     "preset": "streetNo"
+    },
+    {
+     "name": "Codice fiscale",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 669.5,
+     "w": 150,
+     "h": 15,
+     "preset": "taxCode"
+    },
+    {
+     "name": "Documento delegante",
+     "type": "text",
+     "page": 0,
+     "x": 173.2,
+     "y": 640.5,
+     "w": 110.0,
+     "h": 15
+    },
+    {
+     "name": "Numero documento delegante",
+     "type": "text",
+     "page": 0,
+     "x": 297.6,
+     "y": 640.5,
+     "w": 100.0,
+     "h": 15
+    },
+    {
+     "name": "Nome e cognome delegato",
+     "type": "text",
+     "page": 0,
+     "x": 138.4,
+     "y": 588.5,
+     "w": 205.0,
+     "h": 15
+    },
+    {
+     "name": "Luogo di nascita delegato",
+     "type": "text",
+     "page": 0,
+     "x": 385.2,
+     "y": 588.5,
+     "w": 130.0,
+     "h": 15
+    },
+    {
+     "name": "Data di nascita delegato",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 565.5,
+     "w": 80.0,
+     "h": 15
+    },
+    {
+     "name": "Documento delegato",
+     "type": "text",
+     "page": 0,
+     "x": 261.8,
+     "y": 565.5,
+     "w": 110.0,
+     "h": 15
+    },
+    {
+     "name": "Numero documento delegato",
+     "type": "text",
+     "page": 0,
+     "x": 386.2,
+     "y": 565.5,
+     "w": 100.0,
+     "h": 15
+    },
+    {
+     "name": "Ente o ufficio",
+     "type": "text",
+     "page": 0,
+     "x": 227.1,
+     "y": 536.5,
+     "w": 298.2,
+     "h": 15
+    },
+    {
+     "name": "Documenti da ritirare",
+     "type": "multiline",
+     "page": 0,
+     "x": 70,
+     "y": 487.0,
+     "w": 455.3,
+     "h": 67
+    },
+    {
+     "name": "Luogo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 341.5,
+     "w": 110,
+     "h": 15,
+     "preset": "place"
+    },
+    {
+     "name": "Data",
+     "type": "text",
+     "page": 0,
+     "x": 188.6,
+     "y": 341.5,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Firma Il/La delegante",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 326.0,
+     "w": 204.9,
+     "h": 36,
+     "preset": "signature"
+    },
+    {
+     "name": "Firma Il/La delegato/a (per accettazione)",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 250.0,
+     "w": 204.9,
+     "h": 36
+    }
+   ]
+  },
+  {
+   "id": "liberatoria-immagini",
+   "version": "1.0.0",
+   "name": {
+    "it": "Liberatoria immagini e riprese",
+    "en": "Photo and video release"
+   },
+   "description": {
+    "it": "Autorizza l’uso di foto e video in cui compari, con finalità e canali a scelta.",
+    "en": "Allows the use of photos and videos of you, for the purposes and channels chosen."
+   },
+   "icon": "📸",
+   "categories": [
+    "lettere"
+   ],
+   "universal": true,
+   "tags": [
+    "liberatoria",
+    "foto",
+    "video",
+    "privacy"
+   ],
+   "lang": "it",
+   "file": "pdf/liberatoria-immagini.pdf",
+   "pages": 1,
+   "size": 4254,
+   "sha256": "17a5ca67bbee1b0a5c268dfbd4d9c170308c010619a6587ceb028a13a4e8b322",
+   "fields": [
+    {
+     "name": "Nome e cognome",
+     "type": "text",
+     "page": 0,
+     "x": 157.5,
+     "y": 726.0,
+     "w": 205,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Luogo di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 404.4,
+     "y": 726.0,
+     "w": 120.9,
+     "h": 15,
+     "preset": "birthPlace"
+    },
+    {
+     "name": "Provincia di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 76.7,
+     "y": 703.0,
+     "w": 32,
+     "h": 15
+    },
+    {
+     "name": "Data di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 127.6,
+     "y": 703.0,
+     "w": 80,
+     "h": 15,
+     "preset": "birthDate"
+    },
+    {
+     "name": "Città",
+     "type": "text",
+     "page": 0,
+     "x": 268.5,
+     "y": 703.0,
+     "w": 130,
+     "h": 15,
+     "preset": "city"
+    },
+    {
+     "name": "Provincia",
+     "type": "text",
+     "page": 0,
+     "x": 408.1,
+     "y": 703.0,
+     "w": 32,
+     "h": 15,
+     "preset": "province"
+    },
+    {
+     "name": "Via",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 680.0,
+     "w": 180,
+     "h": 15,
+     "preset": "street"
+    },
+    {
+     "name": "Numero civico",
+     "type": "text",
+     "page": 0,
+     "x": 264.4,
+     "y": 680.0,
+     "w": 36,
+     "h": 15,
+     "preset": "streetNo"
+    },
+    {
+     "name": "Codice fiscale",
+     "type": "text",
+     "page": 0,
+     "x": 374.8,
+     "y": 680.0,
+     "w": 150,
+     "h": 15,
+     "preset": "taxCode"
+    },
+    {
+     "name": "Destinatario dell’autorizzazione",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 628.0,
+     "w": 455.3,
+     "h": 15
+    },
+    {
+     "name": "Evento o occasione",
+     "type": "text",
+     "page": 0,
+     "x": 188.8,
+     "y": 582.0,
+     "w": 336.5,
+     "h": 15
+    },
+    {
+     "name": "Data evento",
+     "type": "text",
+     "page": 0,
+     "x": 79.3,
+     "y": 559.0,
+     "w": 80.0,
+     "h": 15
+    },
+    {
+     "name": "Finalità",
+     "type": "multiline",
+     "page": 0,
+     "x": 70,
+     "y": 532.5,
+     "w": 455.3,
+     "h": 44
+    },
+    {
+     "name": "Sito internet",
+     "type": "checkbox",
+     "page": 0,
+     "x": 105.6,
+     "y": 472.0,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Social network",
+     "type": "checkbox",
+     "page": 0,
+     "x": 177.0,
+     "y": 472.0,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Materiale stampato",
+     "type": "checkbox",
+     "page": 0,
+     "x": 261.1,
+     "y": 472.0,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Altro canale",
+     "type": "checkbox",
+     "page": 0,
+     "x": 365.1,
+     "y": 472.0,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Altro canale 2",
+     "type": "text",
+     "page": 0,
+     "x": 403.4,
+     "y": 476.0,
+     "w": 121.9,
+     "h": 15
+    },
+    {
+     "name": "Luogo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 358.0,
+     "w": 110,
+     "h": 15,
+     "preset": "place"
+    },
+    {
+     "name": "Data",
+     "type": "text",
+     "page": 0,
+     "x": 188.6,
+     "y": 358.0,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Firma",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 342.5,
+     "w": 204.9,
+     "h": 36,
+     "preset": "signature"
+    }
+   ]
+  },
+  {
+   "id": "disdetta-recesso",
+   "version": "1.0.0",
+   "name": {
+    "it": "Lettera di disdetta / recesso",
+    "en": "Cancellation letter"
+   },
+   "description": {
+    "it": "Per disdire o recedere da un contratto, un’utenza o un abbonamento, con richiesta di stop agli addebiti.",
+    "en": "To cancel a contract, utility or subscription."
+   },
+   "icon": "✉️",
+   "categories": [
+    "lettere",
+    "casa"
+   ],
+   "universal": true,
+   "tags": [
+    "disdetta",
+    "recesso",
+    "contratto",
+    "abbonamento",
+    "utenze"
+   ],
+   "lang": "it",
+   "file": "pdf/disdetta-recesso.pdf",
+   "pages": 1,
+   "size": 3901,
+   "sha256": "9526188262d87107a5bce6b507af98da5a2059dcc51c8949a70e5b500cccb50b",
+   "fields": [
+    {
+     "name": "Nome e cognome",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 778.4,
+     "w": 230.0,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Via",
+     "type": "text",
+     "page": 0,
+     "x": 86.9,
+     "y": 760.4,
+     "w": 170.0,
+     "h": 15,
+     "preset": "street"
+    },
+    {
+     "name": "Numero civico",
+     "type": "text",
+     "page": 0,
+     "x": 271.3,
+     "y": 760.4,
+     "w": 36,
+     "h": 15,
+     "preset": "streetNo"
+    },
+    {
+     "name": "CAP",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 742.4,
+     "w": 50,
+     "h": 15,
+     "preset": "zip"
+    },
+    {
+     "name": "Città",
+     "type": "text",
+     "page": 0,
+     "x": 122.9,
+     "y": 742.4,
+     "w": 150.0,
+     "h": 15,
+     "preset": "city"
+    },
+    {
+     "name": "Provincia",
+     "type": "text",
+     "page": 0,
+     "x": 282.5,
+     "y": 742.4,
+     "w": 32,
+     "h": 15,
+     "preset": "province"
+    },
+    {
+     "name": "Telefono",
+     "type": "text",
+     "page": 0,
+     "x": 87.2,
+     "y": 724.4,
+     "w": 95.0,
+     "h": 15,
+     "preset": "phone"
+    },
+    {
+     "name": "Email",
+     "type": "text",
+     "page": 0,
+     "x": 213.6,
+     "y": 724.4,
+     "w": 150.0,
+     "h": 15,
+     "preset": "email"
+    },
+    {
+     "name": "Destinatario",
+     "type": "text",
+     "page": 0,
+     "x": 357.7,
+     "y": 694.4,
+     "w": 167.6,
+     "h": 15
+    },
+    {
+     "name": "Indirizzo destinatario",
+     "type": "text",
+     "page": 0,
+     "x": 320,
+     "y": 676.4,
+     "w": 205.3,
+     "h": 15
+    },
+    {
+     "name": "CAP e città destinatario",
+     "type": "text",
+     "page": 0,
+     "x": 320,
+     "y": 653.4,
+     "w": 205.3,
+     "h": 15
+    },
+    {
+     "name": "Numero contratto",
+     "type": "text",
+     "page": 0,
+     "x": 269.3,
+     "y": 616.4,
+     "w": 150.0,
+     "h": 15
+    },
+    {
+     "name": "Servizio o contratto",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 593.4,
+     "w": 455.3,
+     "h": 15
+    },
+    {
+     "name": "Nome e cognome 2",
+     "type": "text",
+     "page": 0,
+     "x": 227.5,
+     "y": 564.4,
+     "w": 205,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Codice fiscale",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 541.4,
+     "w": 150,
+     "h": 15,
+     "preset": "taxCode"
+    },
+    {
+     "name": "Data contratto",
+     "type": "text",
+     "page": 0,
+     "x": 468.5,
+     "y": 541.4,
+     "w": 56.7,
+     "h": 15
+    },
+    {
+     "name": "Disdetta alla scadenza",
+     "type": "checkbox",
+     "page": 0,
+     "x": 69.5,
+     "y": 485.4,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Data scadenza",
+     "type": "text",
+     "page": 0,
+     "x": 310.0,
+     "y": 489.4,
+     "w": 80.0,
+     "h": 15
+    },
+    {
+     "name": "Recesso",
+     "type": "checkbox",
+     "page": 0,
+     "x": 69.5,
+     "y": 462.4,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Data efficacia recesso",
+     "type": "text",
+     "page": 0,
+     "x": 255.7,
+     "y": 466.4,
+     "w": 80.0,
+     "h": 15
+    },
+    {
+     "name": "Stop addebiti",
+     "type": "checkbox",
+     "page": 0,
+     "x": 69.5,
+     "y": 402.4,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Rimborso",
+     "type": "checkbox",
+     "page": 0,
+     "x": 69.5,
+     "y": 379.4,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "IBAN",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 360.4,
+     "w": 215.0,
+     "h": 15
+    },
+    {
+     "name": "Istruzioni restituzione",
+     "type": "checkbox",
+     "page": 0,
+     "x": 69.5,
+     "y": 333.4,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Luogo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 240.4,
+     "w": 110,
+     "h": 15,
+     "preset": "place"
+    },
+    {
+     "name": "Data",
+     "type": "text",
+     "page": 0,
+     "x": 188.6,
+     "y": 240.4,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Firma",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 224.9,
+     "w": 204.9,
+     "h": 36,
+     "preset": "signature"
+    }
+   ]
+  },
+  {
+   "id": "ricevuta-pagamento",
+   "version": "1.0.0",
+   "name": {
+    "it": "Ricevuta di pagamento",
+    "en": "Payment receipt"
+   },
+   "description": {
+    "it": "Ricevuta per una somma incassata (anche canone d’affitto), con causale, periodo e modalità.",
+    "en": "Receipt for money received (rent too), with reason, period and method."
+   },
+   "icon": "🧾",
+   "categories": [
+    "pagamenti",
+    "casa"
+   ],
+   "universal": true,
+   "tags": [
+    "ricevuta",
+    "pagamento",
+    "affitto",
+    "canone"
+   ],
+   "lang": "it",
+   "file": "pdf/ricevuta-pagamento.pdf",
+   "pages": 1,
+   "size": 3208,
+   "sha256": "59b872334e4773a5866c919e083a565ce6a428d4caf96739ec11615d3cae0bcd",
+   "fields": [
+    {
+     "name": "Numero ricevuta",
+     "type": "text",
+     "page": 0,
+     "x": 125.3,
+     "y": 738.5,
+     "w": 70.0,
+     "h": 15
+    },
+    {
+     "name": "Data",
+     "type": "text",
+     "page": 0,
+     "x": 215.1,
+     "y": 738.5,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Nome e cognome",
+     "type": "text",
+     "page": 0,
+     "x": 157.5,
+     "y": 709.5,
+     "w": 205,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Codice fiscale",
+     "type": "text",
+     "page": 0,
+     "x": 436.9,
+     "y": 709.5,
+     "w": 88.3,
+     "h": 15,
+     "preset": "taxCode"
+    },
+    {
+     "name": "Città",
+     "type": "text",
+     "page": 0,
+     "x": 122.4,
+     "y": 686.5,
+     "w": 130,
+     "h": 15,
+     "preset": "city"
+    },
+    {
+     "name": "Via",
+     "type": "text",
+     "page": 0,
+     "x": 284.0,
+     "y": 686.5,
+     "w": 180,
+     "h": 15,
+     "preset": "street"
+    },
+    {
+     "name": "Numero civico",
+     "type": "text",
+     "page": 0,
+     "x": 478.4,
+     "y": 686.5,
+     "w": 36,
+     "h": 15,
+     "preset": "streetNo"
+    },
+    {
+     "name": "Pagante",
+     "type": "text",
+     "page": 0,
+     "x": 158.8,
+     "y": 634.5,
+     "w": 205.0,
+     "h": 15
+    },
+    {
+     "name": "Codice fiscale pagante",
+     "type": "text",
+     "page": 0,
+     "x": 438.2,
+     "y": 634.5,
+     "w": 87.1,
+     "h": 15
+    },
+    {
+     "name": "Importo",
+     "type": "text",
+     "page": 0,
+     "x": 152.4,
+     "y": 611.5,
+     "w": 80.0,
+     "h": 15
+    },
+    {
+     "name": "Importo in lettere",
+     "type": "text",
+     "page": 0,
+     "x": 242.0,
+     "y": 611.5,
+     "w": 283.3,
+     "h": 15
+    },
+    {
+     "name": "Causale",
+     "type": "multiline",
+     "page": 0,
+     "x": 70,
+     "y": 562.0,
+     "w": 455.3,
+     "h": 44
+    },
+    {
+     "name": "Periodo",
+     "type": "text",
+     "page": 0,
+     "x": 295.5,
+     "y": 505.5,
+     "w": 229.8,
+     "h": 15
+    },
+    {
+     "name": "Contanti",
+     "type": "checkbox",
+     "page": 0,
+     "x": 179.1,
+     "y": 472.5,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Bonifico",
+     "type": "checkbox",
+     "page": 0,
+     "x": 232.9,
+     "y": 472.5,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Assegno",
+     "type": "checkbox",
+     "page": 0,
+     "x": 287.9,
+     "y": 472.5,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Numero assegno",
+     "type": "text",
+     "page": 0,
+     "x": 353.1,
+     "y": 476.5,
+     "w": 90.0,
+     "h": 15
+    },
+    {
+     "name": "Altro pagamento",
+     "type": "checkbox",
+     "page": 0,
+     "x": 445.5,
+     "y": 472.5,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Altro modo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 453.5,
+     "w": 455.3,
+     "h": 15
+    },
+    {
+     "name": "Luogo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 410.5,
+     "w": 110,
+     "h": 15,
+     "preset": "place"
+    },
+    {
+     "name": "Data 2",
+     "type": "text",
+     "page": 0,
+     "x": 188.6,
+     "y": 410.5,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Firma di chi riceve",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 395.0,
+     "w": 204.9,
+     "h": 36,
+     "preset": "signature"
+    }
+   ]
+  },
+  {
+   "id": "accesso-atti",
+   "version": "1.0.0",
+   "name": {
+    "it": "Richiesta di accesso agli atti",
+    "en": "Request for access to records"
+   },
+   "description": {
+    "it": "Chiede di vedere o avere copia di documenti di un’amministrazione (L. 241/1990).",
+    "en": "Asks a public office to see or copy its records (Italian law 241/1990)."
+   },
+   "icon": "🏛️",
+   "categories": [
+    "pa"
+   ],
+   "universal": false,
+   "tags": [
+    "accesso agli atti",
+    "l. 241",
+    "copia",
+    "pubblica amministrazione"
+   ],
+   "lang": "it",
+   "file": "pdf/accesso-atti.pdf",
+   "pages": 1,
+   "size": 4729,
+   "sha256": "366fdccdc4dc00ebaf5b24bbdd2aca07f0894db0aff16d7fc83d33b1ec38bad3",
+   "fields": [
+    {
+     "name": "Amministrazione",
+     "type": "text",
+     "page": 0,
+     "x": 307.7,
+     "y": 731.0,
+     "w": 217.6,
+     "h": 15
+    },
+    {
+     "name": "Ufficio",
+     "type": "text",
+     "page": 0,
+     "x": 306.1,
+     "y": 713.0,
+     "w": 219.2,
+     "h": 15
+    },
+    {
+     "name": "Indirizzo amministrazione",
+     "type": "text",
+     "page": 0,
+     "x": 270,
+     "y": 690.0,
+     "w": 255.3,
+     "h": 15
+    },
+    {
+     "name": "Nome e cognome",
+     "type": "text",
+     "page": 0,
+     "x": 157.5,
+     "y": 655.0,
+     "w": 205,
+     "h": 15,
+     "preset": "fullName"
+    },
+    {
+     "name": "Luogo di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 404.4,
+     "y": 655.0,
+     "w": 120.9,
+     "h": 15,
+     "preset": "birthPlace"
+    },
+    {
+     "name": "Provincia di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 76.7,
+     "y": 632.0,
+     "w": 32,
+     "h": 15
+    },
+    {
+     "name": "Data di nascita",
+     "type": "text",
+     "page": 0,
+     "x": 127.6,
+     "y": 632.0,
+     "w": 80,
+     "h": 15,
+     "preset": "birthDate"
+    },
+    {
+     "name": "Città",
+     "type": "text",
+     "page": 0,
+     "x": 268.5,
+     "y": 632.0,
+     "w": 130,
+     "h": 15,
+     "preset": "city"
+    },
+    {
+     "name": "Provincia",
+     "type": "text",
+     "page": 0,
+     "x": 408.1,
+     "y": 632.0,
+     "w": 32,
+     "h": 15,
+     "preset": "province"
+    },
+    {
+     "name": "Via",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 609.0,
+     "w": 180,
+     "h": 15,
+     "preset": "street"
+    },
+    {
+     "name": "Numero civico",
+     "type": "text",
+     "page": 0,
+     "x": 264.4,
+     "y": 609.0,
+     "w": 36,
+     "h": 15,
+     "preset": "streetNo"
+    },
+    {
+     "name": "Codice fiscale",
+     "type": "text",
+     "page": 0,
+     "x": 374.8,
+     "y": 609.0,
+     "w": 150,
+     "h": 15,
+     "preset": "taxCode"
+    },
+    {
+     "name": "Telefono",
+     "type": "text",
+     "page": 0,
+     "x": 110.6,
+     "y": 580.0,
+     "w": 110,
+     "h": 15,
+     "preset": "phone"
+    },
+    {
+     "name": "Email",
+     "type": "text",
+     "page": 0,
+     "x": 276.2,
+     "y": 580.0,
+     "w": 249.1,
+     "h": 15,
+     "preset": "email"
+    },
+    {
+     "name": "Diretto interessato",
+     "type": "checkbox",
+     "page": 0,
+     "x": 130.5,
+     "y": 547.0,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Legale rappresentante",
+     "type": "checkbox",
+     "page": 0,
+     "x": 229.4,
+     "y": 547.0,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Rappresentato",
+     "type": "text",
+     "page": 0,
+     "x": 355.8,
+     "y": 551.0,
+     "w": 110.0,
+     "h": 15
+    },
+    {
+     "name": "Delegato",
+     "type": "checkbox",
+     "page": 0,
+     "x": 468.2,
+     "y": 547.0,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Delegante",
+     "type": "text",
+     "page": 0,
+     "x": 83.7,
+     "y": 528.0,
+     "w": 441.5,
+     "h": 15
+    },
+    {
+     "name": "Visione",
+     "type": "checkbox",
+     "page": 0,
+     "x": 81.3,
+     "y": 472.0,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Copia semplice",
+     "type": "checkbox",
+     "page": 0,
+     "x": 174.4,
+     "y": 472.0,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Copia conforme",
+     "type": "checkbox",
+     "page": 0,
+     "x": 299.7,
+     "y": 472.0,
+     "w": 10,
+     "h": 10
+    },
+    {
+     "name": "Documenti richiesti",
+     "type": "multiline",
+     "page": 0,
+     "x": 70,
+     "y": 426.5,
+     "w": 455.3,
+     "h": 44
+    },
+    {
+     "name": "Procedimento",
+     "type": "text",
+     "page": 0,
+     "x": 223.0,
+     "y": 374.0,
+     "w": 302.3,
+     "h": 15
+    },
+    {
+     "name": "Motivazione",
+     "type": "multiline",
+     "page": 0,
+     "x": 70,
+     "y": 295.5,
+     "w": 455.3,
+     "h": 44
+    },
+    {
+     "name": "Luogo",
+     "type": "text",
+     "page": 0,
+     "x": 70,
+     "y": 243.0,
+     "w": 110,
+     "h": 15,
+     "preset": "place"
+    },
+    {
+     "name": "Data",
+     "type": "text",
+     "page": 0,
+     "x": 188.6,
+     "y": 243.0,
+     "w": 80,
+     "h": 15,
+     "preset": "date"
+    },
+    {
+     "name": "Firma Il/La richiedente",
+     "type": "signature",
+     "page": 0,
+     "x": 320.4,
+     "y": 227.5,
+     "w": 204.9,
+     "h": 36,
+     "preset": "signature"
+    }
+   ]
+  }
+ ]
+}
