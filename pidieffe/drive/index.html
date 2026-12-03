@@ -12,6 +12,11 @@
   .box { max-width: 420px; padding: 24px; text-align: center; }
   .box img { width: 44px; height: 44px; }
   .box p { margin: 12px 0 0; color: #52525b; }
+  /* Google's picker fills the page (a frame in Pidieffe, or its small window) instead of
+     floating as a dialog on a blank page */
+  .picker-dialog-bg { display: none !important; }
+  .picker-dialog { left: 0 !important; top: 0 !important; width: 100% !important; height: 100% !important; border: 0 !important; box-shadow: none !important; border-radius: 0 !important; }
+  .picker-dialog-content, .picker-dialog-content iframe, .picker-dialog .picker-frame { width: 100% !important; height: 100% !important; }
   .box button { margin-top: 16px; padding: 9px 16px; border: 0; border-radius: 10px; background: #e11d48; color: #fff; font: inherit; font-weight: 650; cursor: pointer; }
 </style>
 </head>
@@ -78,6 +83,7 @@
           .setAppId(APP_ID)
           .setLocale(lang)
           .setTitle(folderMode ? T.folderTitle : T.title)
+          .setSize(Math.max(566, innerWidth), Math.max(350, innerHeight))
           .setCallback(function (data) {
             var action = data[google.picker.Response.ACTION];
             if (action === google.picker.Action.PICKED) {
