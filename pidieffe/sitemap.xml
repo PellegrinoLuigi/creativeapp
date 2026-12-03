@@ -32,4 +32,9 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://pellegrinoluigi.github.io/creativeapp/pidieffe/privacy.html?lang=it" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pellegrinoluigi.github.io/creativeapp/pidieffe/privacy.html" />
   </url>
+  <url>
+    <loc>https://pellegrinoluigi.github.io/creativeapp/pidieffe/modelli/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>
