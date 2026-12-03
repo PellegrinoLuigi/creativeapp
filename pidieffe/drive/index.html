@@ -48,6 +48,9 @@
   var lang = (params.get('lang') || 'en').slice(0, 2) === 'it' ? 'it' : 'en';
   // "folder": choose where Pidieffe saves (one folder); otherwise choose PDFs to open
   var folderMode = params.get('mode') === 'folder';
+  // shown in a frame of Pidieffe: Google's picker must be told the address of the top page
+  // (the extension), or it refuses to show itself inside it and stays blank
+  var embedded = params.get('embed') === '1' && window.top !== window;
   var T = {
     en: { opening: 'Opening Google Drive…', noExt: 'Open this page from Pidieffe (Home → From Google Drive).', auth: 'Sign in to Google from Pidieffe, then try again.', fail: 'Google Drive could not be opened.', retry: 'Try again', title: 'Choose PDFs', folderTitle: 'Choose a folder' },
     it: { opening: 'Apertura di Google Drive…', noExt: 'Apri questa pagina da Pidieffe (Home → Da Google Drive).', auth: 'Accedi a Google da Pidieffe, poi riprova.', fail: 'Impossibile aprire Google Drive.', retry: 'Riprova', title: 'Scegli i PDF', folderTitle: 'Scegli la cartella' },
@@ -96,6 +99,7 @@
             }
           });
         if (!folderMode) b.enableFeature(google.picker.Feature.MULTISELECT_ENABLED);
+        if (embedded) b.setOrigin('chrome-extension://' + ext);
         if (API_KEY) b.setDeveloperKey(API_KEY);
         b.build().setVisible(true);
       });
