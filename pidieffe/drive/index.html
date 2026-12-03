@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pidieffe — Google Drive</title>
+<meta name="robots" content="noindex" />
+<link rel="icon" type="image/png" sizes="128x128" href="../assets/icons/icon128.png" />
+<style>
+  html, body { height: 100%; margin: 0; }
+  body { display: grid; place-items: center; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #18181b; background: #fafafa; }
+  .box { max-width: 420px; padding: 24px; text-align: center; }
+  .box img { width: 44px; height: 44px; }
+  .box p { margin: 12px 0 0; color: #52525b; }
+  .box button { margin-top: 16px; padding: 9px 16px; border: 0; border-radius: 10px; background: #e11d48; color: #fff; font: inherit; font-weight: 650; cursor: pointer; }
+</style>
+</head>
+<body>
+<!--
+  Google Drive file picker for the Pidieffe Chrome extension.
+  Google's picker is code loaded from Google, which an extension page may not run: Pidieffe
+  opens this page in a small window. The page asks the extension for its Google token
+  (chrome.runtime.sendMessage, allowed only from this address by the extension's
+  "externally_connectable"), shows the picker (PDFs only) and sends back the ids of the files
+  picked. The files are then downloaded by the extension itself: nothing passes through here
+  or through any server of ours. Access is the "drive.file" scope: only the files picked.
+-->
+<div class="box">
+  <img src="../assets/icons/icon128.png" alt="" />
+  <p id="msg">Opening Google Drive…</p>
+  <button id="retry" type="button" hidden>Try again</button>
+</div>
+<script>
+(function () {
+  // Google Cloud project shared with ForceKIT (its number is the picker's "app id": the files
+  // picked become readable by the extension's own token)
+  var APP_ID = '353024363450';
+  // browser key of the same project, restricted to the Picker API and to this site
+  var API_KEY = '';
+
+  var params = new URLSearchParams(location.search);
+  var ext = params.get('ext') || '';
+  var lang = (params.get('lang') || 'en').slice(0, 2) === 'it' ? 'it' : 'en';
+  var T = {
+    en: { opening: 'Opening Google Drive…', noExt: 'Open this page from Pidieffe (Home → From Google Drive).', auth: 'Sign in to Google from Pidieffe, then try again.', fail: 'Google Drive could not be opened.', retry: 'Try again', title: 'Choose PDFs' },
+    it: { opening: 'Apertura di Google Drive…', noExt: 'Apri questa pagina da Pidieffe (Home → Da Google Drive).', auth: 'Accedi a Google da Pidieffe, poi riprova.', fail: 'Impossibile aprire Google Drive.', retry: 'Riprova', title: 'Scegli i PDF' },
+  }[lang];
+  var msg = document.getElementById('msg');
+  var retry = document.getElementById('retry');
+  document.documentElement.lang = lang;
+  msg.textContent = T.opening;
+  retry.textContent = T.retry;
+  retry.onclick = function () { location.reload(); };
+  var fail = function (text) { msg.textContent = text; retry.hidden = false; };
+
+  if (!/^[a-p]{32}$/.test(ext) || !window.chrome || !chrome.runtime || !chrome.runtime.sendMessage) return fail(T.noExt);
+  var send = function (m, cb) {
+    try { chrome.runtime.sendMessage(ext, m, cb || function () { void chrome.runtime.lastError; }); } catch (e) { fail(T.noExt); }
+  };
+
+  send({ type: 'pidieffe.drive.token' }, function (r) {
+    if (chrome.runtime.lastError || !r) return fail(T.noExt);
+    if (!r.token) return fail(T.auth);
+    var s = document.createElement('script');
+    s.src = 'https://apis.google.com/js/api.js';
+    s.onerror = function () { fail(T.fail); };
+    s.onload = function () {
+      gapi.load('picker', function () {
+        var view = new google.picker.DocsView(google.picker.ViewId.DOCS).setMimeTypes('application/pdf').setIncludeFolders(true).setSelectFolderEnabled(false);
+        var b = new google.picker.PickerBuilder()
+          .addView(view)
+          .enableFeature(google.picker.Feature.MULTISELECT_ENABLED)
+          .enableFeature(google.picker.Feature.SUPPORT_DRIVES)
+          .setOAuthToken(r.token)
+          .setAppId(APP_ID)
+          .setLocale(lang)
+          .setTitle(T.title)
+          .setCallback(function (data) {
+            var action = data[google.picker.Response.ACTION];
+            if (action === google.picker.Action.PICKED) {
+              var files = (data[google.picker.Response.DOCUMENTS] || []).map(function (d) {
+                return { id: d[google.picker.Document.ID], name: d[google.picker.Document.NAME] };
+              });
+              send({ type: 'pidieffe.drive.picked', files: files });
+            } else if (action === google.picker.Action.CANCEL) {
+              send({ type: 'pidieffe.drive.cancel' });
+            }
+          });
+        if (API_KEY) b.setDeveloperKey(API_KEY);
+        b.build().setVisible(true);
+      });
+    };
+    document.head.appendChild(s);
+  });
+})();
+</script>
+</body>
+</html>
