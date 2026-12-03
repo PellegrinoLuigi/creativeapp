@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title data-i18n="pageTitle">Pidieffe — Edit, sign and organize PDFs in your browser</title>
+<!-- seo -->
+<meta name="description" content="Edit text, sign, stamp and fill in PDFs; merge, split and reorder pages; redact personal data, protect with a password and compare versions — free, offline, in Chrome." data-i18n-attr="content:metaDesc" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#e11d48" />
+<link rel="alternate" hreflang="en" href="https://pellegrinoluigi.github.io/creativeapp/pidieffe/" />
+<link rel="alternate" hreflang="it" href="https://pellegrinoluigi.github.io/creativeapp/pidieffe/?lang=it" />
+<link rel="alternate" hreflang="x-default" href="https://pellegrinoluigi.github.io/creativeapp/pidieffe/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Pidieffe" />
+<meta property="og:title" content="Pidieffe — Edit, sign and organize PDFs in your browser" />
+<meta property="og:description" content="Edit text, sign, stamp and fill in PDFs; merge, split and reorder pages; redact personal data, protect with a password and compare versions — free, offline, in Chrome." />
+<meta property="og:url" content="https://pellegrinoluigi.github.io/creativeapp/pidieffe/" />
+<meta property="og:image" content="https://pellegrinoluigi.github.io/creativeapp/pidieffe/assets/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Pidieffe" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Pidieffe — Edit, sign and organize PDFs in your browser" />
+<meta name="twitter:description" content="Edit text, sign, stamp and fill in PDFs; merge, split and reorder pages; redact personal data, protect with a password and compare versions — free, offline, in Chrome." />
+<meta name="twitter:image" content="https://pellegrinoluigi.github.io/creativeapp/pidieffe/assets/og-image.jpg" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pellegrinoluigi.github.io/creativeapp/pidieffe/#website", "url": "https://pellegrinoluigi.github.io/creativeapp/pidieffe/", "name": "Pidieffe", "inLanguage": ["en", "it"]}, {"@type": "SoftwareApplication", "@id": "https://pellegrinoluigi.github.io/creativeapp/pidieffe/#app", "name": "Pidieffe", "applicationCategory": "BusinessApplication", "applicationSubCategory": "Browser extension", "operatingSystem": "Windows, macOS, Linux, ChromeOS", "browserRequirements": "Requires Google Chrome", "url": "https://pellegrinoluigi.github.io/creativeapp/pidieffe/", "installUrl": "https://chromewebstore.google.com/search/Pidieffe", "image": "https://pellegrinoluigi.github.io/creativeapp/pidieffe/assets/icons/icon128.png", "screenshot": ["https://pellegrinoluigi.github.io/creativeapp/pidieffe/assets/shots/en-1-edit.jpg", "https://pellegrinoluigi.github.io/creativeapp/pidieffe/assets/shots/en-2-organize.jpg", "https://pellegrinoluigi.github.io/creativeapp/pidieffe/assets/shots/en-3-redact.jpg", "https://pellegrinoluigi.github.io/creativeapp/pidieffe/assets/shots/en-4-forms.jpg", "https://pellegrinoluigi.github.io/creativeapp/pidieffe/assets/shots/en-5-print.jpg", "https://pellegrinoluigi.github.io/creativeapp/pidieffe/assets/shots/en-6-compare.jpg"], "description": "Edit text, sign, stamp and fill in PDFs; merge, split and reorder pages; redact personal data, protect with a password and compare versions — free, offline, in Chrome.", "featureList": ["Edit any PDF", "Sign and stamp", "Highlight and comment", "Organize pages", "Fill in and create forms", "Redact personal data", "Find text", "Watermark, numbers, headers", "Protect and unlock", "Export and compress", "Print and booklets", "Compare and batch"], "inLanguage": ["en", "it"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Organization", "name": "CreativeApp", "url": "https://pellegrinoluigi.github.io/creativeapp/"}}]}</script>
+<!-- /seo -->
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/icon16.png" />
+<link rel="icon" type="image/png" sizes="128x128" href="assets/icons/icon128.png" />
+<link rel="apple-touch-icon" href="assets/icons/icon128.png" />
+<link rel="stylesheet" href="assets/site.css" />
+<style>
+  .hero { position: relative; padding: 64px 0 40px; }
+  .hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); align-items: center; gap: 48px; }
+  .eyebrow { margin: 0 0 12px; color: var(--accent); font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+  h1 { margin: 0; font-size: clamp(34px, 5vw, 56px); font-weight: 850; line-height: 1.05; letter-spacing: -0.035em; text-wrap: balance; }
+  h1 .grad { display: block; padding-bottom: .14em; margin-bottom: -.14em; color: var(--accent); }
+  .lede { margin: 20px 0 0; max-width: 54ch; color: var(--text-dim); font-size: 18px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .free { margin: 14px 0 0; color: var(--text-dimmer); font-size: 13px; }
+  .stage { position: relative; }
+  .stage .main { display: block; width: 100%; border-radius: 16px; border: 1px solid var(--border); box-shadow: var(--shadow-lg); background: var(--surface); }
+  .stage .float { position: absolute; width: 46%; right: -4%; bottom: -12%; border-radius: 14px; border: 1px solid var(--border); box-shadow: var(--shadow-lg); background: var(--surface); }
+  .stage .hint { margin: 12px 0 0; text-align: center; color: var(--text-dimmer); font-size: 12.5px; }
+  @media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; gap: 48px; } .stage { max-width: 640px; margin: 0 auto; } }
+  @media (max-width: 560px) { .stage .float { display: none; } .hero { padding-top: 40px; } }
+
+  section { padding: 72px 0; }
+  .head { max-width: 680px; margin: 0 auto 40px; text-align: center; }
+  .head .eyebrow { margin: 0 0 10px; }
+  h2 { margin: 0 0 12px; font-size: clamp(26px, 3.6vw, 40px); font-weight: 850; line-height: 1.1; letter-spacing: -0.03em; }
+  .head p { margin: 0; color: var(--text-dim); font-size: 17px; }
+
+  .feats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .feat { display: flex; flex-direction: column; gap: 6px; padding: 22px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+  .feat:hover { box-shadow: var(--shadow-lg); border-color: color-mix(in srgb, var(--accent) 35%, var(--border)); }
+  .feat-n { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; margin-bottom: 8px; border-radius: 11px; background: var(--grad); color: #fff; font-size: 13px; font-weight: 900; letter-spacing: .04em; }
+  .feat.wide { grid-column: 1 / -1; }
+  .feat h3 { margin: 0; font-size: 16.5px; letter-spacing: -0.01em; }
+  .feat p { margin: 0; color: var(--text-dim); font-size: 14px; line-height: 1.55; }
+  @media (max-width: 960px) { .feats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .feats { grid-template-columns: 1fr; } }
+
+  .shots { background: var(--bg-2); }
+  .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .g { display: flex; flex-direction: column; gap: 10px; color: var(--text-dim); font-size: 13.5px; }
+  .g-frame { display: block; overflow: hidden; aspect-ratio: 1300 / 950; border-radius: 14px; border: 1px solid var(--border); background: var(--surface); box-shadow: var(--shadow); transition: transform .18s ease, box-shadow .18s ease; }
+  .g:hover .g-frame { box-shadow: var(--shadow-lg); }
+  .g img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+  .g-cap { padding: 0 4px; font-weight: 600; }
+  @media (max-width: 860px) { .gallery { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; } }
+
+  .trust { display: grid; justify-items: center; gap: 12px; padding: 44px 32px; border-radius: 26px; text-align: center; background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); }
+  .trust-ic { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 14px; background: var(--accent-soft); color: var(--accent); }
+  .trust .eyebrow { margin: 0; }
+  .trust h2 { margin: 0; }
+  .trust p { max-width: 64ch; margin: 0 auto; color: var(--text-dim); font-size: 16.5px; }
+  .trust a { font-weight: 700; }
+  .band { position: relative; overflow: hidden; padding: 52px 32px; border-radius: 28px; text-align: center; background: var(--grad); color: #fff; box-shadow: var(--shadow-lg); }
+  .band h2 { color: #fff; }
+  .band p { margin: 0 auto 24px; max-width: 54ch; color: rgba(255, 255, 255, 0.86); font-size: 17px; }
+  .band .btn-primary { background: #fff; color: var(--accent-deep); box-shadow: none; }
+  .band + section, section.last { padding-bottom: 24px; }
+  .stage .main { aspect-ratio: 1280 / 800; object-fit: cover; }
+  .stage .float { aspect-ratio: 1280 / 800; object-fit: cover; object-position: left top; }
+  .g-frame { aspect-ratio: 1280 / 800; cursor: zoom-in; }
+</style>
+</head>
+<body class="home">
+
+<script type="application/json" id="i18n-data">{"en": {"pageTitle": "Pidieffe — Edit, sign and organize PDFs in your browser", "metaDesc": "Edit text, sign, stamp and fill in PDFs; merge, split and reorder pages; redact personal data, protect with a password and compare versions — free, offline, in Chrome.", "navHome": "Home", "navPrivacy": "Privacy", "navFeatures": "Features", "navShots": "Screenshots", "navCta": "Add to Chrome", "navMenu": "Menu", "lbClose": "Close", "makerBy": "made by", "ctaSupport": "Support the project", "madeBy": "Made by CreativeApp", "eyebrow": "Chrome Extension", "h1a": "Every PDF tool you need,", "h1b": "right in your browser.", "lede": "Edit text, sign, stamp and fill in forms; merge, split and reorder pages; redact personal data, protect with a password and compare versions. Everything runs offline: your files never leave your computer.", "ctaBadge": "Add to Chrome — it’s free", "freeNote": "Free, no account required. No ads, no tracking.", "heroAlt": "Pidieffe editing a contract: a highlight, an Approved stamp and a comment", "heroFloatAlt": "The pages of a report in the Organize view", "heroHint": "The real editor: tools on the left, options on top, pages in the middle.", "featuresTitle": "Features", "featuresP": "A complete PDF editor in a browser tab — no installation beyond the extension, no upload.", "f1t": "Edit any PDF", "f1d": "Change the text of the document, add text boxes, images, shapes, arrows and freehand drawings. Add your own fonts for any alphabet.", "f2t": "Sign and stamp", "f2d": "Draw, type or upload your signature; Approved, Paid, Draft and custom stamps with the date; digital signatures with your .p12 / .pfx certificate.", "f3t": "Highlight and comment", "f3d": "Highlights that follow the text, sticky-note comments, links. Annotations made with other programs become editable too.", "f4t": "Organize pages", "f4d": "Merge, split, reorder by dragging, rotate, duplicate, extract, insert and delete pages; change page sizes; remove blank pages.", "f5t": "Fill in and create forms", "f5d": "Type straight into PDF forms and keep them fillable or flatten them. Add text fields, checkboxes, menus and signature fields to any PDF.", "f6t": "Redact personal data", "f6d": "Find e-mails, phone numbers, IBANs, card numbers and tax codes — values are checked — and remove them for good, not just covered.", "f7t": "Find text", "f7d": "Search every page, ignoring case and accents, and highlight or redact all the results at once.", "f8t": "Watermark, numbers, headers", "f8d": "Text or image watermarks, page numbers (Bates numbering too), header and footer with file name and date.", "f9t": "Protect and unlock", "f9d": "Password protection with AES-256 and printing / copying / editing permissions. Protected PDFs open with their password and become editable.", "f10t": "Export and compress", "f10d": "Download as PDF, compressed PDF or PNG / JPG images; convert to grayscale with text still sharp.", "f11t": "Print and booklets", "f11d": "A print preview with several pages per sheet, fit to paper, booklets and grayscale — exactly what comes out of the printer.", "f12t": "Compare and batch", "f12d": "Compare two versions side by side, with a slider or the differences only. Apply the same operations to many PDFs at once.", "shotsTitle": "Screenshots", "shotsP": "The extension as it is — click a picture to see it full size.", "s1": "Edit: text, highlights, stamps and comments", "s2": "Organize: pages as a grid, drag to reorder", "s3": "Redact personal data, checked before removal", "s4": "Fill in forms and sign", "s5": "Print preview: four pages per sheet", "s6": "Compare: the differences between two versions", "privacyH2": "Your files stay with you", "privacyP1": "Pidieffe has no server: PDFs are opened, edited and saved inside your browser. Nothing is uploaded, nothing is tracked.", "privacyP2": "Read the full <a href=\"privacy.html\">privacy policy<\/a> for the details.", "bandH2": "Ready to try Pidieffe?", "bandP": "Free on the Chrome Web Store — installs in seconds and works entirely in your browser.", "footer1": "Pidieffe — edit, sign and organize PDFs, offline.", "shot1": "assets/shots/en-1-edit.jpg", "shot2": "assets/shots/en-2-organize.jpg", "shot3": "assets/shots/en-3-redact.jpg", "shot4": "assets/shots/en-4-forms.jpg", "shot5": "assets/shots/en-5-print.jpg", "shot6": "assets/shots/en-6-compare.jpg"}, "it": {"pageTitle": "Pidieffe — Modifica, firma e organizza i PDF nel browser", "metaDesc": "Modifica testo, firma, timbra e compila i PDF; unisci, dividi e riordina le pagine; oscura i dati personali, proteggi con password e confronta versioni — gratis, offline, in Chrome.", "navHome": "Home", "navPrivacy": "Privacy", "navFeatures": "Funzionalità", "navShots": "Screenshot", "navCta": "Aggiungi a Chrome", "navMenu": "Menu", "lbClose": "Chiudi", "makerBy": "fatto da", "ctaSupport": "Sostieni il progetto", "madeBy": "Realizzato da CreativeApp", "eyebrow": "Estensione Chrome", "h1a": "Tutti gli strumenti per i PDF,", "h1b": "direttamente nel browser.", "lede": "Modifica il testo, firma, timbra e compila i moduli; unisci, dividi e riordina le pagine; oscura i dati personali, proteggi con password e confronta le versioni. Tutto offline: i tuoi file non lasciano mai il computer.", "ctaBadge": "Aggiungi a Chrome — è gratis", "freeNote": "Gratis, nessun account richiesto. Niente pubblicità, niente tracciamento.", "heroAlt": "Pidieffe mentre modifica un contratto: un’evidenziazione, il timbro Approvato e un commento", "heroFloatAlt": "Le pagine di una relazione nella vista Organizza", "heroHint": "L’editor vero: strumenti a sinistra, opzioni in alto, pagine al centro.", "featuresTitle": "Funzionalità", "featuresP": "Un editor PDF completo in una scheda del browser — nient’altro da installare oltre all’estensione, nessun caricamento online.", "f1t": "Modifica qualsiasi PDF", "f1d": "Cambia il testo del documento, aggiungi caselle di testo, immagini, forme, frecce e disegni a mano libera. Aggiungi i tuoi font per qualsiasi alfabeto.", "f2t": "Firma e timbra", "f2d": "Disegna, scrivi o carica la firma; timbri Approvato, Pagato, Bozza e personalizzati con la data; firma digitale con il tuo certificato .p12 / .pfx.", "f3t": "Evidenzia e commenta", "f3d": "Evidenziazioni che seguono il testo, commenti a post-it, link. Anche le annotazioni fatte con altri programmi diventano modificabili.", "f4t": "Organizza le pagine", "f4d": "Unisci, dividi, riordina trascinando, ruota, duplica, estrai, inserisci ed elimina pagine; cambia il formato; rimuovi le pagine vuote.", "f5t": "Compila e crea moduli", "f5d": "Scrivi direttamente nei moduli PDF e lasciali compilabili o appiattiscili. Aggiungi campi di testo, caselle, menu e campi firma a qualsiasi PDF.", "f6t": "Oscura i dati personali", "f6d": "Trova e-mail, telefoni, IBAN, carte e codici fiscali — i valori vengono verificati — e li elimina davvero, non li copre soltanto.", "f7t": "Cerca nel testo", "f7d": "Cerca in tutte le pagine, ignorando maiuscole e accenti, ed evidenzia o oscura tutti i risultati in un colpo.", "f8t": "Filigrana, numeri, intestazioni", "f8d": "Filigrane di testo o immagine, numeri di pagina (anche numerazione Bates), intestazione e piè di pagina con nome del file e data.", "f9t": "Proteggi e sblocca", "f9d": "Protezione con password AES-256 e permessi di stampa / copia / modifica. I PDF protetti si aprono con la loro password e diventano modificabili.", "f10t": "Esporta e comprimi", "f10d": "Scarica come PDF, PDF compresso o immagini PNG / JPG; converti in scala di grigi con il testo sempre nitido.", "f11t": "Stampa e libretti", "f11d": "Un’anteprima di stampa con più pagine per foglio, adattamento al foglio, libretti e scala di grigi — esattamente ciò che esce dalla stampante.", "f12t": "Confronta ed elabora in serie", "f12d": "Confronta due versioni affiancate, con lo scorrimento o solo le differenze. Applica le stesse operazioni a tanti PDF insieme.", "shotsTitle": "Screenshot", "shotsP": "L’estensione così com’è — clicca un’immagine per vederla a grandezza piena.", "s1": "Modifica: testo, evidenziazioni, timbri e commenti", "s2": "Organizza: le pagine in griglia, trascina per riordinare", "s3": "Oscura i dati personali, controllati prima di eliminarli", "s4": "Compila i moduli e firma", "s5": "Anteprima di stampa: quattro pagine per foglio", "s6": "Confronta: le differenze tra due versioni", "privacyH2": "I tuoi file restano tuoi", "privacyP1": "Pidieffe non ha un server: i PDF si aprono, si modificano e si salvano dentro il tuo browser. Niente viene caricato online, niente viene tracciato.", "privacyP2": "Leggi l’<a href=\"privacy.html\">informativa sulla privacy<\/a> completa per i dettagli.", "bandH2": "Pronto a provare Pidieffe?", "bandP": "Gratis sul Chrome Web Store — si installa in pochi secondi e funziona tutto nel tuo browser.", "footer1": "Pidieffe — modifica, firma e organizza PDF, offline.", "shot1": "assets/shots/it-1-edit.jpg", "shot2": "assets/shots/it-2-organize.jpg", "shot3": "assets/shots/it-3-redact.jpg", "shot4": "assets/shots/it-4-forms.jpg", "shot5": "assets/shots/it-5-print.jpg", "shot6": "assets/shots/it-6-compare.jpg"}}</script>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="index.html"><img src="assets/icons/icon128.png" alt="" />Pidieffe</a>
+    <a class="maker" href="https://pellegrinoluigi.github.io/creativeapp/" title="CreativeApp"><span data-i18n="makerBy" data-i18n-html>made by</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.6 2.2 4.5 6.2 4.5c2.3 0 3.9 1.3 5.8 3.6 1.9-2.3 3.5-3.6 5.8-3.6 4 0 5.8 4.1 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg><b>CreativeApp</b></a>
+    <nav class="nav" aria-label="Site">
+        <a href="#features" data-i18n="navFeatures" data-i18n-html>Features</a>
+        <a href="#screenshots" data-i18n="navShots" data-i18n-html>Screenshots</a>
+        <a href="privacy.html" data-i18n="navPrivacy" data-i18n-html>Privacy</a>
+    </nav>
+    <div class="top-right">
+      <nav class="langnav" aria-label="Language">
+        <a href="#" data-lang="en" class="active">EN</a><a href="#" data-lang="it">IT</a>
+      </nav>
+      <a class="btn btn-primary btn-sm cta-top" href="https://chromewebstore.google.com/search/Pidieffe" target="_blank" rel="noopener noreferrer" data-i18n="navCta" data-i18n-html>Add to Chrome</a>
+      <details class="menu">
+        <summary aria-label="Menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+        <div class="menu-list">
+        <a href="#features" data-i18n="navFeatures" data-i18n-html>Features</a>
+        <a href="#screenshots" data-i18n="navShots" data-i18n-html>Screenshots</a>
+        <a href="privacy.html" data-i18n="navPrivacy" data-i18n-html>Privacy</a>
+          <a class="btn btn-primary" href="https://chromewebstore.google.com/search/Pidieffe" target="_blank" rel="noopener noreferrer" data-i18n="navCta" data-i18n-html>Add to Chrome</a>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" data-i18n="eyebrow" data-i18n-html>Chrome Extension</p>
+        <h1><span data-i18n="h1a" data-i18n-html>Every PDF tool you need,</span> <span class="grad" data-i18n="h1b" data-i18n-html>right in your browser.</span></h1>
+        <p class="lede" data-i18n="lede" data-i18n-html>Edit text, sign, stamp and fill in forms; merge, split and reorder pages; redact personal data, protect with a password and compare versions. Everything runs offline: your files never leave your computer.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://chromewebstore.google.com/search/Pidieffe" target="_blank" rel="noopener noreferrer" data-i18n="ctaBadge" data-i18n-html>Add to Chrome — it’s free</a>
+          <a class="btn btn-ghost" href="https://buymeacoffee.com/creativeapp" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span data-i18n="ctaSupport" data-i18n-html>Support the project</span></a>
+        </div>
+        <p class="free" data-i18n="freeNote" data-i18n-html>Free, no account required. No ads, no tracking.</p>
+      </div>
+      <div class="stage">
+        <img class="main" src="assets/shots/en-1-edit.jpg" alt="Pidieffe editing a contract: a highlight, an Approved stamp and a comment" width="1280" height="800" data-i18n-attr="src:shot1,alt:heroAlt" />
+        <img class="float" src="assets/shots/en-2-organize.jpg" alt="The pages of a report in the Organize view" width="1280" height="800" loading="lazy" data-i18n-attr="src:shot2,alt:heroFloatAlt" />
+        <p class="hint" data-i18n="heroHint" data-i18n-html>The real editor: tools on the left, options on top, pages in the middle.</p>
+      </div>
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="head"><h2 data-i18n="featuresTitle" data-i18n-html>Features</h2><p data-i18n="featuresP" data-i18n-html>A complete PDF editor in a browser tab — no installation beyond the extension, no upload.</p></div>
+      <div class="feats">
+      <div class="feat"><span class="feat-n">01</span><h3 data-i18n="f1t" data-i18n-html>Edit any PDF</h3><p data-i18n="f1d" data-i18n-html>Change the text of the document, add text boxes, images, shapes, arrows and freehand drawings. Add your own fonts for any alphabet.</p></div>
+      <div class="feat"><span class="feat-n">02</span><h3 data-i18n="f2t" data-i18n-html>Sign and stamp</h3><p data-i18n="f2d" data-i18n-html>Draw, type or upload your signature; Approved, Paid, Draft and custom stamps with the date; digital signatures with your .p12 / .pfx certificate.</p></div>
+      <div class="feat"><span class="feat-n">03</span><h3 data-i18n="f3t" data-i18n-html>Highlight and comment</h3><p data-i18n="f3d" data-i18n-html>Highlights that follow the text, sticky-note comments, links. Annotations made with other programs become editable too.</p></div>
+      <div class="feat"><span class="feat-n">04</span><h3 data-i18n="f4t" data-i18n-html>Organize pages</h3><p data-i18n="f4d" data-i18n-html>Merge, split, reorder by dragging, rotate, duplicate, extract, insert and delete pages; change page sizes; remove blank pages.</p></div>
+      <div class="feat"><span class="feat-n">05</span><h3 data-i18n="f5t" data-i18n-html>Fill in and create forms</h3><p data-i18n="f5d" data-i18n-html>Type straight into PDF forms and keep them fillable or flatten them. Add text fields, checkboxes, menus and signature fields to any PDF.</p></div>
+      <div class="feat"><span class="feat-n">06</span><h3 data-i18n="f6t" data-i18n-html>Redact personal data</h3><p data-i18n="f6d" data-i18n-html>Find e-mails, phone numbers, IBANs, card numbers and tax codes — values are checked — and remove them for good, not just covered.</p></div>
+      <div class="feat"><span class="feat-n">07</span><h3 data-i18n="f7t" data-i18n-html>Find text</h3><p data-i18n="f7d" data-i18n-html>Search every page, ignoring case and accents, and highlight or redact all the results at once.</p></div>
+      <div class="feat"><span class="feat-n">08</span><h3 data-i18n="f8t" data-i18n-html>Watermark, numbers, headers</h3><p data-i18n="f8d" data-i18n-html>Text or image watermarks, page numbers (Bates numbering too), header and footer with file name and date.</p></div>
+      <div class="feat"><span class="feat-n">09</span><h3 data-i18n="f9t" data-i18n-html>Protect and unlock</h3><p data-i18n="f9d" data-i18n-html>Password protection with AES-256 and printing / copying / editing permissions. Protected PDFs open with their password and become editable.</p></div>
+      <div class="feat"><span class="feat-n">10</span><h3 data-i18n="f10t" data-i18n-html>Export and compress</h3><p data-i18n="f10d" data-i18n-html>Download as PDF, compressed PDF or PNG / JPG images; convert to grayscale with text still sharp.</p></div>
+      <div class="feat"><span class="feat-n">11</span><h3 data-i18n="f11t" data-i18n-html>Print and booklets</h3><p data-i18n="f11d" data-i18n-html>A print preview with several pages per sheet, fit to paper, booklets and grayscale — exactly what comes out of the printer.</p></div>
+      <div class="feat"><span class="feat-n">12</span><h3 data-i18n="f12t" data-i18n-html>Compare and batch</h3><p data-i18n="f12d" data-i18n-html>Compare two versions side by side, with a slider or the differences only. Apply the same operations to many PDFs at once.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenshots" class="shots">
+    <div class="wrap">
+      <div class="head"><h2 data-i18n="shotsTitle" data-i18n-html>Screenshots</h2><p data-i18n="shotsP" data-i18n-html>The extension as it is — click a picture to see it full size.</p></div>
+      <div class="gallery">
+      <figure class="g"><a class="g-frame" href="assets/shots/en-1-edit.jpg" data-zoom data-i18n-attr="href:shot1"><img src="assets/shots/en-1-edit.jpg" alt="Edit: text, highlights, stamps and comments" loading="lazy" width="1280" height="800" data-i18n-attr="src:shot1,alt:s1" /></a><figcaption class="g-cap" data-i18n="s1" data-i18n-html>Edit: text, highlights, stamps and comments</figcaption></figure>
+      <figure class="g"><a class="g-frame" href="assets/shots/en-2-organize.jpg" data-zoom data-i18n-attr="href:shot2"><img src="assets/shots/en-2-organize.jpg" alt="Organize: pages as a grid, drag to reorder" loading="lazy" width="1280" height="800" data-i18n-attr="src:shot2,alt:s2" /></a><figcaption class="g-cap" data-i18n="s2" data-i18n-html>Organize: pages as a grid, drag to reorder</figcaption></figure>
+      <figure class="g"><a class="g-frame" href="assets/shots/en-3-redact.jpg" data-zoom data-i18n-attr="href:shot3"><img src="assets/shots/en-3-redact.jpg" alt="Redact personal data, checked before removal" loading="lazy" width="1280" height="800" data-i18n-attr="src:shot3,alt:s3" /></a><figcaption class="g-cap" data-i18n="s3" data-i18n-html>Redact personal data, checked before removal</figcaption></figure>
+      <figure class="g"><a class="g-frame" href="assets/shots/en-4-forms.jpg" data-zoom data-i18n-attr="href:shot4"><img src="assets/shots/en-4-forms.jpg" alt="Fill in forms and sign" loading="lazy" width="1280" height="800" data-i18n-attr="src:shot4,alt:s4" /></a><figcaption class="g-cap" data-i18n="s4" data-i18n-html>Fill in forms and sign</figcaption></figure>
+      <figure class="g"><a class="g-frame" href="assets/shots/en-5-print.jpg" data-zoom data-i18n-attr="href:shot5"><img src="assets/shots/en-5-print.jpg" alt="Print preview: four pages per sheet" loading="lazy" width="1280" height="800" data-i18n-attr="src:shot5,alt:s5" /></a><figcaption class="g-cap" data-i18n="s5" data-i18n-html>Print preview: four pages per sheet</figcaption></figure>
+      <figure class="g"><a class="g-frame" href="assets/shots/en-6-compare.jpg" data-zoom data-i18n-attr="href:shot6"><img src="assets/shots/en-6-compare.jpg" alt="Compare: the differences between two versions" loading="lazy" width="1280" height="800" data-i18n-attr="src:shot6,alt:s6" /></a><figcaption class="g-cap" data-i18n="s6" data-i18n-html>Compare: the differences between two versions</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap">
+      <div class="trust">
+        <span class="trust-ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <p class="eyebrow" data-i18n="navPrivacy" data-i18n-html>Privacy</p>
+        <h2 data-i18n="privacyH2" data-i18n-html>Your files stay with you</h2>
+        <p data-i18n="privacyP1" data-i18n-html>Pidieffe has no server: PDFs are opened, edited and saved inside your browser. Nothing is uploaded, nothing is tracked.</p>
+        <p data-i18n="privacyP2" data-i18n-html>Read the full <a href="privacy.html">privacy policy</a> for the details.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="last">
+    <div class="wrap">
+      <div class="band">
+        <h2 data-i18n="bandH2" data-i18n-html>Ready to try Pidieffe?</h2>
+        <p data-i18n="bandP" data-i18n-html>Free on the Chrome Web Store — installs in seconds and works entirely in your browser.</p>
+        <a class="btn btn-primary" href="https://chromewebstore.google.com/search/Pidieffe" target="_blank" rel="noopener noreferrer" data-i18n="ctaBadge" data-i18n-html>Add to Chrome — it’s free</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="wrap">
+<footer>
+  <div class="fl">
+    <span data-i18n="footer1" data-i18n-html>Pidieffe — edit, sign and organize PDFs, offline.</span>
+  </div>
+  <div class="links">
+    <a href="privacy.html" data-i18n="navPrivacy" data-i18n-html>Privacy</a>
+    <a href="https://buymeacoffee.com/creativeapp" target="_blank" rel="noopener noreferrer" data-i18n="ctaSupport" data-i18n-html>Support the project</a>
+    <a href="https://pellegrinoluigi.github.io/creativeapp/" data-i18n="madeBy" data-i18n-html>Made by CreativeApp</a>
+  </div>
+</footer>
+</div>
+
+<script src="assets/i18n.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
