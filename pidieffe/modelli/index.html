@@ -1,13 +1,16 @@
 <!doctype html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Modelli PDF pronti da compilare — Pidieffe</title>
-<meta name="description" content="Autocertificazioni, deleghe, liberatorie, lettere di disdetta, ricevute e richieste alla PA: modelli PDF gratuiti, compilabili con Pidieffe con i tuoi dati già inseriti." />
+<title data-i18n="pageTitle">Ready-to-fill PDF templates — Pidieffe</title>
+<meta name="description" content="Self-declarations, proxies, image releases, cancellation letters, receipts and requests to public offices: free PDF templates, filled in with Pidieffe with your data already in place." data-i18n-attr="content:metaDesc" />
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#e11d48" />
 <link rel="canonical" href="https://pellegrinoluigi.github.io/creativeapp/pidieffe/modelli/" />
+<link rel="alternate" hreflang="en" href="https://pellegrinoluigi.github.io/creativeapp/pidieffe/modelli/" />
+<link rel="alternate" hreflang="it" href="https://pellegrinoluigi.github.io/creativeapp/pidieffe/modelli/?lang=it" />
+<link rel="alternate" hreflang="x-default" href="https://pellegrinoluigi.github.io/creativeapp/pidieffe/modelli/" />
 <link rel="icon" type="image/png" sizes="128x128" href="../assets/icons/icon128.png" />
 <link rel="stylesheet" href="../assets/site.css" />
 <style>
@@ -33,56 +36,87 @@
 </style>
 </head>
 <body>
+<script type="application/json" id="i18n-data">{"en": {"pageTitle": "Ready-to-fill PDF templates — Pidieffe", "metaDesc": "Self-declarations, proxies, image releases, cancellation letters, receipts and requests to public offices: free PDF templates, filled in with Pidieffe with your data already in place.", "navHome": "Home", "navFeatures": "Features", "navShots": "Screenshots", "navTemplates": "Templates", "navPrivacy": "Privacy", "navContact": "Contact", "navCta": "Add to Chrome", "navMenu": "Menu", "makerBy": "made by", "ctaSupport": "Support the project", "madeBy": "Made by CreativeApp", "footer1": "Pidieffe — edit, sign and organize PDFs, offline.", "eyebrow": "Pidieffe templates", "h1": "Ready-to-fill PDF templates", "lede": "Self-declarations, proxies, releases, letters and receipts (in Italian). In Pidieffe you find them on the Home, under <b>Ready-made templates<\/b>: they open with the fields in place, filled with the data you saved (name, date of birth, tax code, address…). You can also download them here and print them.", "search": "Search a template…", "empty": "No template found.", "loadError": "The templates could not be loaded.", "all": "All", "universal": "Universal", "universalOne": "Universal", "download": "Download the PDF", "page": "page", "pages": "pages", "fields": "fields"}, "it": {"pageTitle": "Modelli PDF pronti da compilare — Pidieffe", "metaDesc": "Autocertificazioni, deleghe, liberatorie, lettere di disdetta, ricevute e richieste alla PA: modelli PDF gratuiti, compilabili con Pidieffe con i tuoi dati già inseriti.", "navHome": "Home", "navFeatures": "Funzionalità", "navShots": "Screenshot", "navTemplates": "Modelli", "navPrivacy": "Privacy", "navContact": "Contatti", "navCta": "Aggiungi a Chrome", "navMenu": "Menu", "makerBy": "fatto da", "ctaSupport": "Sostieni il progetto", "madeBy": "Realizzato da CreativeApp", "footer1": "Pidieffe — modifica, firma e organizza PDF, offline.", "eyebrow": "Modelli Pidieffe", "h1": "Modelli PDF pronti da compilare", "lede": "Autocertificazioni, deleghe, liberatorie, lettere e ricevute. In Pidieffe li trovi nella Home, alla voce <b>Modelli pronti<\/b>: si aprono con i campi già pronti e compilati con i dati che hai salvato (nome, data di nascita, codice fiscale, indirizzo…). Puoi anche scaricarli da qui e stamparli.", "search": "Cerca un modello…", "empty": "Nessun modello trovato.", "loadError": "Impossibile caricare il catalogo.", "all": "Tutti", "universal": "Universali", "universalOne": "Universale", "download": "Scarica il PDF", "page": "pagina", "pages": "pagine", "fields": "campi"}}</script>
+
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="../index.html"><img src="../assets/icons/icon128.png" alt="" />Pidieffe</a>
-    <nav class="nav" aria-label="Sito">
-      <a href="../index.html">Home</a>
-      <a href="./" class="active">Modelli</a>
-      <a href="../privacy.html">Privacy</a>
+    <a class="maker" href="https://pellegrinoluigi.github.io/creativeapp/" title="CreativeApp"><span data-i18n="makerBy" data-i18n-html>made by</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.6 2.2 4.5 6.2 4.5c2.3 0 3.9 1.3 5.8 3.6 1.9-2.3 3.5-3.6 5.8-3.6 4 0 5.8 4.1 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg><b>CreativeApp</b></a>
+    <nav class="nav" aria-label="Site">
+        <a href="../index.html#features" data-i18n="navFeatures" data-i18n-html>Features</a>
+        <a href="../index.html#screenshots" data-i18n="navShots" data-i18n-html>Screenshots</a>
+        <a href="./" class="active" aria-current="page" data-i18n="navTemplates" data-i18n-html>Templates</a>
+        <a href="../privacy.html" data-i18n="navPrivacy" data-i18n-html>Privacy</a>
+        <a href="../index.html#contact" data-i18n="navContact" data-i18n-html>Contact</a>
     </nav>
     <div class="top-right">
-      <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/pidieffe/lknhnelnighonmlnjiigjianhdpldhma" target="_blank" rel="noopener noreferrer">Aggiungi a Chrome</a>
+      <nav class="langnav" aria-label="Language">
+        <a href="#" data-lang="en" class="active">EN</a><a href="#" data-lang="it">IT</a>
+      </nav>
+      <a class="btn btn-primary btn-sm cta-top" href="https://chromewebstore.google.com/detail/pidieffe/lknhnelnighonmlnjiigjianhdpldhma" target="_blank" rel="noopener noreferrer" data-i18n="navCta" data-i18n-html>Add to Chrome</a>
+      <details class="menu">
+        <summary aria-label="Menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+        <div class="menu-list">
+        <a href="../index.html#features" data-i18n="navFeatures" data-i18n-html>Features</a>
+        <a href="../index.html#screenshots" data-i18n="navShots" data-i18n-html>Screenshots</a>
+        <a href="./" class="active" aria-current="page" data-i18n="navTemplates" data-i18n-html>Templates</a>
+        <a href="../privacy.html" data-i18n="navPrivacy" data-i18n-html>Privacy</a>
+        <a href="../index.html#contact" data-i18n="navContact" data-i18n-html>Contact</a>
+          <a class="btn btn-primary" href="https://chromewebstore.google.com/detail/pidieffe/lknhnelnighonmlnjiigjianhdpldhma" target="_blank" rel="noopener noreferrer" data-i18n="navCta" data-i18n-html>Add to Chrome</a>
+        </div>
+      </details>
     </div>
   </div>
 </header>
 
 <main class="wrap">
   <section class="hero">
-    <p class="eyebrow">Modelli Pidieffe</p>
-    <h1>Modelli PDF pronti da compilare</h1>
-    <p class="lede">Autocertificazioni, deleghe, liberatorie, lettere e ricevute. In Pidieffe li trovi nella Home, alla voce <b>Modelli</b>: si aprono con i campi già pronti e compilati con i dati che hai salvato (nome, data di nascita, codice fiscale, indirizzo…). Puoi anche scaricarli da qui e stamparli.</p>
+    <p class="eyebrow" data-i18n="eyebrow">Pidieffe templates</p>
+    <h1 data-i18n="h1">Ready-to-fill PDF templates</h1>
+    <p class="lede" data-i18n="lede" data-i18n-html>Self-declarations, proxies, releases, letters and receipts (in Italian). In Pidieffe you find them on the Home, under <b>Ready-made templates</b>: they open with the fields in place, filled with the data you saved (name, date of birth, tax code, address…). You can also download them here and print them.</p>
     <p class="note" id="disclaimer"></p>
   </section>
   <div class="bar">
-    <input id="q" type="search" placeholder="Cerca un modello…" aria-label="Cerca un modello" />
+    <input id="q" type="search" placeholder="Search a template…" aria-label="Search a template…" data-i18n-attr="placeholder:search,aria-label:search" />
     <div id="chips"></div>
   </div>
   <div class="grid" id="grid"></div>
-  <p class="empty" id="empty" hidden>Nessun modello trovato.</p>
+  <p class="empty" id="empty" hidden></p>
 </main>
 
 <div class="wrap">
 <footer>
-  <div class="fl"><span>Pidieffe — modifica, firma e organizza PDF, offline.</span></div>
-  <div class="links"><a href="../privacy.html">Privacy</a><a href="https://pellegrinoluigi.github.io/creativeapp/">Realizzato da CreativeApp</a></div>
+  <div class="fl">
+    <span data-i18n="footer1" data-i18n-html>Pidieffe — edit, sign and organize PDFs, offline.</span>
+  </div>
+  <div class="links">
+    <a href="./" data-i18n="navTemplates" data-i18n-html>Templates</a>
+    <a href="../privacy.html" data-i18n="navPrivacy" data-i18n-html>Privacy</a>
+    <a href="../index.html#contact" data-i18n="navContact" data-i18n-html>Contact</a>
+    <a href="https://buymeacoffee.com/creativeapp" target="_blank" rel="noopener noreferrer" data-i18n="ctaSupport" data-i18n-html>Support the project</a>
+    <a href="https://pellegrinoluigi.github.io/creativeapp/" data-i18n="madeBy" data-i18n-html>Made by CreativeApp</a>
+  </div>
 </footer>
 </div>
 
+<script src="../assets/i18n.js"></script>
+<script src="../assets/site.js"></script>
 <script>
 (async () => {
-  const lang = (new URLSearchParams(location.search).get('lang') || navigator.language || 'it').slice(0, 2) === 'en' ? 'en' : 'it';
-  const pick = (o) => (o && (o[lang] || o.it || o.en)) || '';
   const $ = (id) => document.getElementById(id);
+  const dict = JSON.parse($('i18n-data').textContent);
+  // the language the shared i18n script put on the page (EN / IT in the header)
+  const lang = () => (document.documentElement.lang === 'it' ? 'it' : 'en');
+  const tr = (k) => dict[lang()][k] || dict.en[k];
+  const pick = (o) => (o && (o[lang()] || o.it || o.en)) || '';
   let cat;
   try {
     cat = await (await fetch('catalog.json', { cache: 'no-cache' })).json();
   } catch {
     $('empty').hidden = false;
-    $('empty').textContent = 'Impossibile caricare il catalogo.';
+    $('empty').textContent = tr('loadError');
     return;
   }
-  $('disclaimer').textContent = pick(cat.disclaimer);
   let filter = 'all';
   const chip = (id, label) => {
     const b = document.createElement('button');
@@ -92,27 +126,32 @@
     b.onclick = () => { filter = id; render(); };
     return b;
   };
-  const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   function render() {
-    $('chips').replaceChildren(chip('all', lang === 'en' ? 'All' : 'Tutti'), chip('universal', lang === 'en' ? 'Universal' : 'Universali'), ...cat.categories.map((c) => chip(c.id, `${c.icon} ${pick(c.label)}`)));
+    $('disclaimer').textContent = pick(cat.disclaimer);
+    $('empty').textContent = tr('empty');
+    $('chips').replaceChildren(chip('all', tr('all')), chip('universal', tr('universal')), ...cat.categories.map((c) => chip(c.id, `${c.icon} ${pick(c.label)}`)));
     const q = norm($('q').value.trim());
-    const list = cat.templates.filter((t) => (filter === 'all' || (filter === 'universal' ? t.universal : t.categories.includes(filter))) && (!q || norm([pick(t.name), pick(t.description), ...t.tags].join(' ')).includes(q)));
+    const list = cat.templates.filter((t) => (filter === 'all' || (filter === 'universal' ? t.universal : t.categories.includes(filter))) && (!q || norm([t.name.it, t.name.en, t.description.it, t.description.en, ...t.tags].join(' ')).includes(q)));
     $('grid').replaceChildren(...list.map((t) => {
       const el = document.createElement('article');
       el.className = 'tpl';
-      el.innerHTML = `<span class="ico" aria-hidden="true"></span>${t.universal ? `<span class="badge">${lang === 'en' ? 'Universal' : 'Universale'}</span>` : ''}<h3></h3><p></p><span class="meta"></span><div class="row"><a class="btn btn-primary" download></a></div>`;
+      el.innerHTML = `<span class="ico" aria-hidden="true"></span>${t.universal ? '<span class="badge"></span>' : ''}<h3></h3><p></p><span class="meta"></span><div class="row"><a class="btn btn-primary" download></a></div>`;
       el.querySelector('.ico').textContent = t.icon;
+      if (t.universal) el.querySelector('.badge').textContent = tr('universalOne');
       el.querySelector('h3').textContent = pick(t.name);
       el.querySelector('p').textContent = pick(t.description);
-      el.querySelector('.meta').textContent = `${t.pages} ${t.pages > 1 ? (lang === 'en' ? 'pages' : 'pagine') : (lang === 'en' ? 'page' : 'pagina')} · ${t.fields.length} ${lang === 'en' ? 'fields' : 'campi'} · v${t.version}`;
+      el.querySelector('.meta').textContent = `${t.pages} ${t.pages > 1 ? tr('pages') : tr('page')} · ${t.fields.length} ${tr('fields')} · v${t.version}`;
       const a = el.querySelector('a');
       a.href = t.file;
-      a.textContent = lang === 'en' ? 'Download PDF' : 'Scarica il PDF';
+      a.textContent = tr('download');
       return el;
     }));
     $('empty').hidden = list.length > 0;
   }
   $('q').addEventListener('input', render);
+  // EN / IT: the shared script changes the page, then the list follows
+  document.querySelectorAll('.langnav a[data-lang]').forEach((a) => a.addEventListener('click', () => setTimeout(render)));
   render();
 })();
 </script>
