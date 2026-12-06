@@ -137,6 +137,7 @@ footer a:hover { color: var(--accent); }
 .variant { --v: #0176d3; --v-soft: rgba(1, 118, 211, 0.1); display: inline-flex; align-items: center; gap: 7px; height: 32px; padding: 0 11px 0 6px; border: 1px solid transparent; border-radius: 9px; color: var(--text-dim); font-size: 14px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; transition: background .15s, color .15s, border-color .15s; }
 .variant img { width: 22px; height: 22px; border-radius: 6px; }
 .variant b { font-weight: inherit; }
+.variant .v-pre { font-style: normal; }
 .variant.v-space { --v: #a8202b; --v-soft: rgba(168, 32, 43, 0.1); }
 .variant:hover { color: var(--v); border-color: color-mix(in srgb, var(--v) 35%, transparent); }
 .variant.on { background: var(--v-soft); border-color: color-mix(in srgb, var(--v) 45%, transparent); color: var(--text); }
@@ -146,3 +147,17 @@ footer a:hover { color: var(--accent); }
 :root[data-theme="dark"] .variant.v-space { --v: #ef6b73; --v-soft: rgba(239, 107, 115, 0.16); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .variant { --v: #1b96ff; --v-soft: rgba(27, 150, 255, 0.16); } :root:not([data-theme="light"]) .variant.v-space { --v: #ef6b73; --v-soft: rgba(239, 107, 115, 0.16); } }
 @media (max-width: 720px) { .variant:not(.on) span { display: none; } .variant:not(.on) { padding: 0 5px; } }
+/* telefono: le due pillole non si stringono (il testo usciva dal bordo); nella pillola attiva di Space
+   resta solo «Space», e spazi e lingue si fanno piu' stretti perche' tutto stia in una riga */
+@media (max-width: 560px) {
+  .variants, .variant { flex-shrink: 0; }
+  .variant.on .v-pre { display: none; }
+  .variant { gap: 6px; padding: 0 9px 0 5px; }
+  .top-in { gap: 10px; }
+  .top-right { gap: 8px; }
+}
+@media (max-width: 400px) {
+  .wrap.top-in { padding: 0 12px; }
+  .langnav a { padding: 3px 4px; }
+  .menu summary { width: 34px; height: 34px; }
+}
